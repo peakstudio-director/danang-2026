@@ -188,7 +188,7 @@ section{padding:44px 0 8px}
 .ev .addr span{font-size:11px;color:var(--ink3);margin-right:6px}
 .ev .info{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:8px;font-size:12.5px;color:var(--ink2)}
 .ev .info span{display:inline-flex;align-items:center;gap:5px}
-.ev .act{display:flex;gap:6px;margin-top:10px}
+.ev .act{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .ev .act .btn{padding:6px 10px;font-size:12px;border-radius:8px}
 .ev.key h4{font-size:18px}
 .ev.is-now::before{content:"";position:absolute;left:-12px;top:18px;bottom:18px;width:3px;border-radius:2px;background:var(--live)}
@@ -323,6 +323,7 @@ footer p+p{margin-top:6px}
     <a href="#d4">4일차</a>
     <a href="#d5">5일차</a>
     <a href="#book">항공·숙소</a>
+    <a href="#links">예약 링크</a>
     <a href="#move">교통</a>
     <a href="#money">돈</a>
     <a href="#talk">회화</a>
@@ -404,12 +405,12 @@ footer p+p{margin-top:6px}
       <p>비행 피로 푸는 첫 일정. 마사지 끝나고 샤워도 무료.</p>
       <div class="info"><span>10:30–23:00</span><span>아로마 90분 69만동 정도</span><span>한시장에서 걸어서 1분</span></div>
       <div class="addr"><span>주소</span>51 Nguyễn Thái Học, Hải Châu, Đà Nẵng</div>
-      <div class="act"><button class="btn" data-show="spa">주소 보여주기</button><a class="btn" data-q="DaNang The Hill Spa 51 Nguyễn Thái Học">구글맵</a></div></div></li>
+      <div class="act"><button class="btn" data-show="spa">주소 보여주기</button><a class="btn" data-q="DaNang The Hill Spa 51 Nguyễn Thái Học">구글맵</a><a class="btn" href="https://pf.kakao.com/_zxecqn/chat" target="_blank" rel="noopener">카톡 예약</a></div></div></li>
     <li class="ev key" data-t="2026-12-13T13:00:00+07:00"><time>13:00</time><div>
       <h4>점심 · 베트남 식당<span class="tag-now">지금</span></h4>
       <p>둘 중 하나. 둘 다 스파·한시장에서 걸어서 3분 안. 반쎄오, 분짜, 모닝글로리, 볶음밥을 여러 개 시켜서 나눠 먹기.</p>
       <ul class="opts">
-        <li><span class="mini" style="--pc:#F76B15">밥</span><div><b>란조</b> <span class="zh vi">Nhà hàng Làn Gió</span><br>핑크 성당 바로 맞은편, 실내가 쾌적해서 부모님 모시기 좋다. 구글 지도에서 미리 예약 가능(4시간 전까지)이라 기다릴 필요 없음. 10:30–22:30.<br><span class="vi">169 Trần Phú, Hải Châu</span> · <a href="#" data-q="Nhà hàng Làn Gió 169 Trần Phú Đà Nẵng">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#F76B15">밥</span><div><b>란조</b> <span class="zh vi">Nhà hàng Làn Gió</span><br>핑크 성당 바로 맞은편, 실내가 쾌적해서 부모님 모시기 좋다. 구글 지도에서 미리 예약 가능(4시간 전까지)이라 기다릴 필요 없음. 10:30–22:30.<br><span class="vi">169 Trần Phú, Hải Châu</span> · <a href="#" data-q="Nhà hàng Làn Gió 169 Trần Phú Đà Nẵng">구글맵·예약</a></div></li>
         <li><span class="mini" style="--pc:#F76B15">밥</span><div><b>안토이</b> <span class="zh vi">Ăn Thôi</span><br>미쉐린 빕구르망 3년 연속. 예약이 안 되고 줄이 길다(점심때 1시간 넘게 기다렸다는 후기도). 한시장 바로 앞. 10:30–21:30.<br><span class="vi">114 Bạch Đằng, Hải Châu</span> · <a href="#" data-q="Ăn Thôi 114 Bạch Đằng Đà Nẵng">구글맵</a></div></li>
       </ul>
       <p style="margin-top:8px">부모님 모시고 가는 날이라 <strong>란조 예약</strong>을 추천. 안토이는 4일차 저녁 같은 때 '안토이 하이산(미케비치 해산물점)'으로도 갈 수 있다.</p></div></li>
@@ -455,7 +456,7 @@ footer p+p{margin-top:6px}
       <p>케이블카 타고 산 정상으로. 골든브릿지(거대한 손이 받친 다리)는 사람 몰리기 전 오전 10시 전에, 그다음 프렌치 빌리지와 꽃정원.</p>
       <div class="info"><span>08:00–22:00 (케이블카는 날씨 따라 멈춤)</span><span>성인 100만동 · 70세 이상 80만동</span><span>점심 뷔페 포함권 130만동</span></div>
       <div class="addr"><span>주소</span>Sun World Ba Na Hills, Hòa Ninh, Hòa Vang, Đà Nẵng</div>
-      <div class="act"><button class="btn" data-show="bana">주소 보여주기</button><a class="btn" data-q="Sun World Ba Na Hills cable car station">구글맵</a></div></div></li>
+      <div class="act"><button class="btn" data-show="bana">주소 보여주기</button><a class="btn" data-q="Sun World Ba Na Hills cable car station">구글맵</a><a class="btn" href="https://sunworld.vn/en/banahills" target="_blank" rel="noopener">공식 티켓</a></div></div></li>
     <li class="ev" data-t="2026-12-14T12:00:00+07:00"><time>12:00</time><div>
       <h4><span class="who a">A 맑으면</span>정상에서 점심 뷔페 → 하산<span class="tag-now">지금</span></h4>
       <p>뷔페 포함권이면 따로 살 필요 없음. 13시 반쯤 케이블카로 내려와서 미케비치 쪽 마사지로.</p></div></li>
@@ -475,7 +476,7 @@ footer p+p{margin-top:6px}
       <p>미케비치에서 걸어서 5–7분, 안트엉 거리. 개인 사물함·샤워 있음. 4명이 같이 받을 방은 예약할 때 미리 말하기. 픽업이나 드랍 한쪽은 해준다는 후기가 있으니 예약할 때 문의.</p>
       <div class="info"><span>09:00–22:30</span><span>90분 기준이면 16:30에 끝</span></div>
       <div class="addr"><span>주소</span>99-101 Phan Tứ, Ngũ Hành Sơn, Đà Nẵng</div>
-      <div class="act"><button class="btn" data-show="herb">주소 보여주기</button><a class="btn" data-q="Herbal Spa Da Nang Branch 1 99-101 Phan Tứ">구글맵</a></div></div></li>
+      <div class="act"><button class="btn" data-show="herb">주소 보여주기</button><a class="btn" data-q="Herbal Spa Da Nang Branch 1 99-101 Phan Tứ">구글맵</a><a class="btn" href="https://herbalspa.vn/kr" target="_blank" rel="noopener">예약</a></div></div></li>
     <li class="leg"><span></span><div class="lg">허벌스파 → 하얏트 리젠시 <span class="dur">차로 10분 정도</span></div></li>
     <li class="ev key" data-t="2026-12-14T16:45:00+07:00"><time>16:45</time><div>
       <h4><span class="mini h">숙2</span>하얏트 리젠시 체크인<span class="tag-now">지금</span></h4>
@@ -517,7 +518,7 @@ footer p+p{margin-top:6px}
       <p>호이안 올드타운에서 북쪽으로 3km 정도, 차로 10분. 허브 향 좋은 작은 살롱이라 4명 동시에 받으려면 꼭 미리 예약.</p>
       <div class="info"><span>10:00–19:00</span><span>목요일 휴무 (이날은 화요일이라 OK)</span><span>+84 936 823 831</span></div>
       <div class="addr"><span>주소</span>32-34 Bầu Ốc Hạ 2, Hội An Tây</div>
-      <div class="act"><button class="btn" data-show="uru">주소 보여주기</button><a class="btn" data-q="uruan Herbal Salon Hội An">구글맵</a><a class="btn" href="tel:+84936823831">전화</a></div></div></li>
+      <div class="act"><button class="btn" data-show="uru">주소 보여주기</button><a class="btn" data-q="uruan Herbal Salon Hội An">구글맵</a><a class="btn" href="https://jp.uruanspa.com/" target="_blank" rel="noopener">홈페이지</a><a class="btn" href="tel:+84936823831">전화</a></div></div></li>
     <li class="ev key" data-t="2026-12-15T16:00:00+07:00"><time>16:00</time><div>
       <h4><span class="mini">7</span>호이안 올드타운<span class="tag-now">지금</span></h4>
       <p>올드타운은 차가 못 들어가서 입구에서 내린다. 16:15 전통 공연, 16:30 다도 체험을 입장권으로 볼 수 있다. 17시 15분쯤 해가 지면 등불이 켜진다.</p>
@@ -604,6 +605,7 @@ footer p+p{margin-top:6px}
     </div>
   </div>
   <p class="note">아고다 여행 일정 기준. 터미널은 각 전자항공권에서 확인.</p>
+  <div class="btns"><a class="btn primary" href="https://www.agoda.com/trips/shared/92589e77-b373-42c4-87db-348268877922" target="_blank" rel="noopener">아고다 예약 내역 보기</a></div>
 
   <div class="stay">
     <div class="when">1박 · 12월 13일 일 → 14일 월 · 객실 2개</div>
@@ -637,6 +639,19 @@ footer p+p{margin-top:6px}
       <a class="btn" href="tel:+842363981234">전화</a>
     </div>
   </div>
+</section>
+
+<section id="links">
+  <div class="sec-h"><span class="no">03-1</span><h2>예약 · 바로가기</h2><span class="aside">누르면 바로 열림</span></div>
+  <ul class="rows">
+    <li><b>항공 · 숙소</b><p>아고다 공유 일정 (비엣젯 · 제주항공 · 브릴리언트 · 하얏트)<br><a class="btn" style="margin-top:8px" href="https://www.agoda.com/trips/shared/92589e77-b373-42c4-87db-348268877922" target="_blank" rel="noopener">아고다 열기</a></p></li>
+    <li><b>더힐스파</b><p>1일차 공항 픽업 · 11:30 마사지. 카카오톡으로 한국어 예약·문의<br><a class="btn" style="margin-top:8px" href="https://pf.kakao.com/_zxecqn/chat" target="_blank" rel="noopener">카톡 상담</a> <a class="btn" style="margin-top:8px" href="https://thehillspa.imweb.me" target="_blank" rel="noopener">홈페이지</a></p></li>
+    <li><b>란조</b><p>1일차 점심. 구글 지도 가게 페이지의 예약 버튼으로 (4시간 전까지)<br><a class="btn" style="margin-top:8px" data-q="Nhà hàng Làn Gió 169 Trần Phú Đà Nẵng">구글맵에서 예약</a></p></li>
+    <li><b>안토이</b><p>예약 불가, 현장 대기 (해산물점 안토이 하이산만 온라인 예약)<br><a class="btn" style="margin-top:8px" href="https://an-thoi.vn/" target="_blank" rel="noopener">홈페이지</a></p></li>
+    <li><b>바나힐</b><p>2일차. Sun World 공식 사이트에서 티켓·운영 공지 확인<br><a class="btn" style="margin-top:8px" href="https://sunworld.vn/en/banahills" target="_blank" rel="noopener">공식 사이트</a></p></li>
+    <li><b>허벌스파</b><p>2일차 15:00 · 다낭 1호점(미케비치 쪽). 한국어 페이지에서 예약<br><a class="btn" style="margin-top:8px" href="https://herbalspa.vn/kr" target="_blank" rel="noopener">예약 페이지</a> <a class="btn" style="margin-top:8px" href="https://herbalspa.vn/en/branches/herbal-spa-da-nang-branch-1-1022.html" target="_blank" rel="noopener">1호점 안내</a></p></li>
+    <li><b>우루안</b><p>3일차 14:00 · 호이안. 4명 동시 예약 필수<br><a class="btn" style="margin-top:8px" href="https://jp.uruanspa.com/" target="_blank" rel="noopener">홈페이지</a> <a class="btn" style="margin-top:8px" href="tel:+84936823831">전화</a></p></li>
+  </ul>
 </section>
 
 <section id="move">
