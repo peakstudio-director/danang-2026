@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>다낭 가족여행 · 12월 13–17일</title>
+<meta name="color-scheme" content="light only">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="description" content="다낭 4박 5일 가족여행 일정표 · 날씨별 플랜 · 지도 · 주소">
+<meta property="og:title" content="다낭 가족여행 · 4박 5일">
+<meta property="og:description" content="날짜별 일정, 날씨 따라 바꾸는 플랜, 숙소·지도·주소·회화">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{
+  --paper:#FFFFFF; --card:#F6F6F4; --ink:#121211; --ink2:#55534F; --ink3:#8C8A85;
+  --rule:rgba(18,18,17,.11); --rule2:rgba(18,18,17,.06);
+  --bl:#0070BD; --r:#E3002C; --a:#8246AF; --g:#008659; --bus:#3A3A38;
+  --live:#12A150; --w:600px; --pad:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:64px;background:#fff;color-scheme:light}
+body{background:var(--paper);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","PingFang TC","Noto Sans TC",system-ui,sans-serif;
+  font-size:15px;line-height:1.55;letter-spacing:-.01em;font-feature-settings:"tnum" 1;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 var(--pad)}
+.zh{font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--ink3)}
+
+/* cover */
+.cover{padding-top:calc(28px + env(safe-area-inset-top));padding-bottom:28px}
+.cover-top{display:flex;justify-content:space-between;align-items:baseline}
+.title{font-size:clamp(60px,18vw,104px);font-weight:820;letter-spacing:-.06em;line-height:1.02;margin:36px 0 0 -3px;word-break:keep-all}
+.title-zh{font-size:15px;color:var(--ink3);margin-top:10px;letter-spacing:.3em}
+.tagline{font-size:23px;font-weight:700;letter-spacing:-.03em;margin-top:24px}
+.sub{color:var(--ink2);margin-top:6px}
+.status{margin-top:26px;display:flex;align-items:center;gap:12px;background:var(--ink);color:#fff;border-radius:14px;padding:14px 16px;text-decoration:none}
+.status .dot{width:8px;height:8px;border-radius:50%;background:var(--live);flex:none;box-shadow:0 0 0 4px rgba(18,161,80,.25)}
+.status b{font-weight:700}
+.status .s2{opacity:.65;font-size:13px}
+.status .arrow{margin-left:auto;opacity:.6}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:18px;border-top:1px solid var(--rule)}
+.facts div{padding:12px 0 0}
+.facts div+div{padding-left:12px;border-left:1px solid var(--rule)}
+.facts dt{font-size:11px;color:var(--ink3)}
+.facts dd{font-size:15px;font-weight:700;letter-spacing:-.02em;margin-top:2px}
+
+.todo{display:block;margin-top:16px;text-decoration:none;border:1.5px solid #E5484D;border-radius:14px;padding:14px 16px;background:#FFF5F5}
+.todo .tg{display:inline-block;font-size:11px;font-weight:800;color:#fff;background:#E5484D;border-radius:5px;padding:2px 7px}
+.todo b{display:block;font-size:16.5px;font-weight:780;letter-spacing:-.02em;margin-top:8px}
+.todo .d{display:block;font-size:12.5px;color:var(--ink2);margin-top:2px}
+.todo .go{display:inline-block;margin-top:10px;font-size:13px;font-weight:750;color:#E5484D}
+/* nav */
+nav.tabs{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--rule)}
+nav.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:10px;padding-bottom:10px}
+nav.tabs .wrap::-webkit-scrollbar{display:none}
+nav.tabs a:first-child{margin-left:-12px}
+nav.tabs a{flex:none;text-decoration:none;font-size:13px;font-weight:600;color:var(--ink2);padding:7px 12px;border-radius:999px;white-space:nowrap}
+nav.tabs a.on{background:var(--ink);color:#fff}
+nav.tabs a .today{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--live);margin-left:5px;vertical-align:2px}
+
+/* sections */
+section{padding:44px 0 8px}
+.sec-h{display:flex;align-items:baseline;gap:12px;padding-bottom:14px;border-bottom:2px solid var(--ink);margin-bottom:4px}
+.sec-h .no{font-size:12px;font-weight:700;color:var(--ink3);letter-spacing:.04em}
+.sec-h h2{font-size:22px;font-weight:780;letter-spacing:-.035em}
+.sec-h .aside{margin-left:auto;font-size:12px;color:var(--ink3)}
+.note{font-size:12px;color:var(--ink3);margin-top:10px}
+
+/* overview */
+.ov a{display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:center;padding:15px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.ov .d{font-size:12px;font-weight:700;color:var(--ink3);line-height:1.3}
+.ov .d b{display:block;font-size:20px;color:var(--ink);letter-spacing:-.03em}
+.ov h3{font-size:16px;font-weight:700;letter-spacing:-.025em}
+.ov p{font-size:13px;color:var(--ink2)}
+.ov .chev{color:var(--ink3)}
+
+.crew{margin:18px 0 6px;border:1px solid var(--rule);border-radius:16px;padding:14px 12px 8px;background:var(--card)}
+.cr-h,.cr-r{display:grid;grid-template-columns:44px repeat(5,1fr);column-gap:3px;align-items:center}
+.cr-h span{font-size:11px;color:var(--ink3);text-align:center;line-height:1.2}
+.cr-h span b{display:block;font-size:15px;color:var(--ink);font-weight:750}
+.cr-r{grid-template-rows:auto;margin-top:8px;position:relative}
+.cr-r .nm{grid-column:1;grid-row:1 / 3;font-size:13px;font-weight:750}
+.cr-r i{grid-row:1;height:10px;border-radius:5px;background:var(--ink)}
+.cr-r em{grid-row:2;font-style:normal;font-size:10.5px;color:var(--ink2);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cr-r.stay{margin-top:12px;padding-top:10px;border-top:1px solid var(--rule)}
+.cr-r.stay b{grid-row:1;font-size:11px;font-weight:750;text-align:center;border-radius:6px;padding:4px 0;background:#fff;border:1.5px solid var(--ink)}
+.cr-r.stay .s1{border-color:#F76B15;color:#F76B15}.cr-r.stay .s2{border-color:#0E9F8E;color:#0E9F8E}.cr-r.stay .s3{border-style:dashed;color:var(--ink3);border-color:var(--ink3)}
+.who{display:inline-block;font-size:11px;font-weight:800;color:#fff;background:var(--ink);border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:2px}
+.who.me{background:#5B5BD6}.who.three{background:#3A3A38}.who.all{background:#121211}
+.rbox .trk+.trk{margin-top:12px;padding-top:12px;border-top:1px solid var(--rule)}
+/* real map */
+.chips{display:flex;gap:6px;margin:16px 0 10px;overflow-x:auto;scrollbar-width:none}
+.chips button{flex:none;appearance:none;border:1px solid var(--rule);background:#fff;color:var(--ink2);font:inherit;font-size:13px;font-weight:650;padding:7px 13px;border-radius:999px;cursor:pointer}
+.chips button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+#map{height:380px;border-radius:16px;border:1px solid var(--rule);overflow:hidden;background:#F2F2EF;z-index:1}
+#map .fallback{display:grid;place-items:center;height:100%;font-size:13px;color:var(--ink3)}
+.pin{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--pc,var(--ink));color:#fff;font:800 12px/1 "Pretendard Variable",Pretendard,sans-serif;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.pin.h{border-radius:7px;width:30px;font-size:11px;background:#fff;color:var(--pc,var(--ink));border:2.5px solid var(--pc,var(--ink))}
+.pin.tbd{border-style:dashed}
+.pin.dim{opacity:.28}
+.leaflet-popup-content{font-family:"Pretendard Variable",Pretendard,sans-serif;font-size:13px;line-height:1.5;margin:12px 14px}
+.leaflet-popup-content b{font-size:14px}
+.leaflet-popup-content .zh{color:var(--ink3);font-size:12px}
+.leaflet-popup-content a{font-weight:700}
+.route{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;font-size:13px;color:var(--ink2);margin-top:12px}
+.route b{color:var(--ink);font-weight:700}
+.route .arr{color:var(--ink3)}
+.mini{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 4px;border-radius:50%;background:var(--pc,var(--ink));color:#fff;font-size:10.5px;font-weight:800;vertical-align:1px}
+.mini.h{border-radius:5px;background:#fff;color:var(--pc,var(--ink));border:1.5px solid var(--pc,var(--ink));min-width:26px}
+
+.places{list-style:none;margin-top:18px}
+.places li{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:15px 0;border-bottom:1px solid var(--rule)}
+.places li:first-child{border-top:1px solid var(--rule)}
+.places .mini{width:26px;height:26px;font-size:12px}
+.places .mini.h{width:32px}
+.places h4{font-size:15.5px;font-weight:720;letter-spacing:-.02em}
+.places .zh{font-size:12.5px;color:var(--ink3)}
+.places .ad{font-size:13.5px;margin-top:6px}
+.places .ad span{font-size:11px;color:var(--ink3);margin-right:6px}
+.places .days{font-size:12px;color:var(--ink2);margin-top:2px}
+
+/* line badge */
+.ln{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:18px;padding:0 5px;border-radius:5px;font-size:10.5px;font-weight:800;color:#fff;letter-spacing:.02em;vertical-align:1px}
+.ln.bl{background:var(--bl)} .ln.r{background:var(--r)} .ln.a{background:var(--a)} .ln.g{background:var(--g)}
+.ln.taxi{background:#F2B705;color:#111}
+
+.mapcard{margin-top:16px;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:16px 14px 10px}
+.mapcard svg{display:block;width:100%;height:auto}
+.mapcard text{font-family:inherit;fill:var(--ink)}
+.mapcard .t2{fill:var(--ink3)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--ink2);padding:10px 4px 4px;border-top:1px solid var(--rule2);margin-top:6px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:16px;height:4px;border-radius:2px;display:inline-block}
+
+/* flights / stays */
+.pass{background:var(--card);border:1px solid var(--rule);border-radius:16px;margin-top:16px;overflow:hidden}
+.pass-top{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px dashed var(--rule);font-size:12px;color:var(--ink2)}
+.pass-top b{color:var(--ink);font-weight:700}
+.pass-main{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;padding:16px}
+.pass-main .code{font-size:28px;font-weight:800;letter-spacing:-.04em;line-height:1}
+.pass-main .tm{font-size:15px;font-weight:700;margin-top:6px}
+.pass-main .pl{font-size:12px;color:var(--ink3)}
+.pass-main .right{text-align:right}
+.pass-main .mid{text-align:center;color:var(--ink3);font-size:12px;padding:0 8px 18px}
+.pass-main .mid .line{display:block;width:60px;height:1px;background:var(--rule);margin:6px auto 0}
+.stay{background:var(--card);border:1px solid var(--rule);border-radius:16px;margin-top:16px;padding:18px 16px}
+.stay .when{font-size:12px;font-weight:700;color:var(--ink3)}
+.stay h3{font-size:19px;font-weight:780;letter-spacing:-.03em;margin-top:6px}
+.stay .zh{color:var(--ink2);font-size:14px}
+.stay dl{display:grid;grid-template-columns:72px 1fr;gap:8px 10px;margin-top:14px;padding-top:14px;border-top:1px solid var(--rule2);font-size:13.5px}
+.stay dt{color:var(--ink3)}
+.stay.tbd{background:#fff;border-style:dashed}
+.btns{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.btn{appearance:none;border:1px solid var(--rule);background:#fff;color:var(--ink);font:inherit;font-size:13px;font-weight:600;padding:9px 13px;border-radius:10px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* day */
+.day-h .meta{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;color:var(--ink3);letter-spacing:.02em}
+.day-h .meta .dn{color:#fff;background:var(--dc);padding:4px 10px;border-radius:999px}
+.day-h .sbox{margin-top:16px;border:1.5px solid var(--dc);border-radius:14px;padding:13px 14px;background:#fff}
+.day-h .sbox .lab{font-size:11px;font-weight:800;color:var(--dc)}
+.day-h .sbox h5{font-size:16px;font-weight:750;letter-spacing:-.02em;margin-top:4px}
+.day-h .sbox .ad{font-size:13px;margin-top:4px}
+.day-h .sbox .nt{font-size:12.5px;color:var(--ink2);margin-top:2px}
+.day-h .sbox .btns{margin-top:10px}
+.day-h .sbox .btn{padding:7px 11px;font-size:12px;border-radius:8px}
+.ov a .d{color:var(--dc)}
+.hdot{display:inline-block;width:7px;height:7px;border-radius:2px;border:1.5px solid var(--dc);margin-right:6px;vertical-align:0}
+.day-h h2{font-size:30px;font-weight:800;letter-spacing:-.045em;line-height:1.15;margin-top:8px}
+.day-h p{color:var(--ink2);margin-top:6px;font-size:14px}
+.day-h .rbox{margin-top:16px;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:12px 14px}
+.day-h .rbox .lab{font-size:11px;font-weight:700;color:var(--ink3)}
+.day-h .rbox .route{margin-top:6px}
+.day-h .rbox .btns{margin-top:10px}
+.day-h .rbox .btn{padding:7px 11px;font-size:12px;border-radius:8px}
+.day-h .rule{height:3px;background:var(--dc);margin-top:16px;border-radius:2px}
+.tl{list-style:none;margin-top:4px}
+.ev{display:grid;grid-template-columns:52px 1fr;gap:0 14px;padding:16px 0;border-bottom:1px solid var(--rule);position:relative}
+.ev time{font-size:15px;font-weight:750;letter-spacing:-.02em;padding-top:1px}
+.ev time small{display:block;font-size:10px;font-weight:600;color:var(--ink3)}
+.ev h4{font-size:16.5px;font-weight:720;letter-spacing:-.025em;line-height:1.35}
+.ev h4 .zh{font-size:12.5px;font-weight:500;color:var(--ink3);margin-left:6px}
+.ev h4 .mini{margin-right:6px;vertical-align:2px}
+.ev p{font-size:13.5px;color:var(--ink2);margin-top:4px}
+.ev .addr{font-size:13px;margin-top:8px;padding:8px 10px;background:var(--card);border-radius:8px}
+.ev .addr span{font-size:11px;color:var(--ink3);margin-right:6px}
+.ev .info{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:8px;font-size:12.5px;color:var(--ink2)}
+.ev .info span{display:inline-flex;align-items:center;gap:5px}
+.ev .act{display:flex;gap:6px;margin-top:10px}
+.ev .act .btn{padding:6px 10px;font-size:12px;border-radius:8px}
+.ev.key h4{font-size:18px}
+.ev.is-now::before{content:"";position:absolute;left:-12px;top:18px;bottom:18px;width:3px;border-radius:2px;background:var(--live)}
+.ev.is-now time{color:var(--live)}
+.ev .tag-now{display:none;font-size:10px;font-weight:800;color:#fff;background:var(--live);border-radius:4px;padding:1px 5px;margin-left:6px;vertical-align:2px}
+.ev.is-now .tag-now{display:inline-block}
+.opts{list-style:none;margin-top:10px;border-top:1px solid var(--rule2)}
+.opts li{display:grid;grid-template-columns:32px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--rule2);font-size:13px;color:var(--ink2);line-height:1.55}
+.opts b{color:var(--ink);font-size:14px}
+.opts .zh{font-size:12px;color:var(--ink3)}
+.opts a{font-weight:700;font-size:12px}
+.about{margin-top:10px;padding:10px 12px 10px 14px;border-left:3px solid var(--dc,var(--ink));background:#FAFAF8;border-radius:0 10px 10px 0;font-size:13px;color:var(--ink2);line-height:1.6}
+.about b{display:block;font-size:11px;font-weight:800;color:var(--dc,var(--ink));margin-bottom:4px}
+.about ul{list-style:none}
+.about li{position:relative;padding-left:11px}
+.about li+li{margin-top:4px}
+.about li::before{content:"";position:absolute;left:0;top:.7em;width:4px;height:4px;border-radius:50%;background:var(--ink3)}
+.leg{display:grid;grid-template-columns:52px 1fr;gap:0 14px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:12.5px;color:var(--ink2)}
+.leg .lg{line-height:1.9}
+.leg .lg .ln{margin-right:3px}
+.leg .dur{display:block;line-height:1.4;color:var(--ink3);font-size:12px}
+
+/* info blocks */
+.rows{list-style:none}
+.rows li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.rows li>b{font-weight:700;font-size:13.5px}
+.rows li p{color:var(--ink2);font-size:13.5px}
+.rows li p strong{color:var(--ink)}
+.calc{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin-top:16px;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:14px 16px}
+.calc label{font-size:11px;color:var(--ink3);font-weight:600;display:block}
+.calc input{width:100%;border:0;background:transparent;color:var(--ink);font:inherit;font-size:24px;font-weight:780;letter-spacing:-.03em;padding:2px 0;outline:none}
+.calc .eq{color:var(--ink3)}
+.price{width:100%;border-collapse:collapse;margin-top:8px;font-size:13.5px}
+.price td{padding:10px 0;border-bottom:1px solid var(--rule)}
+.price td:nth-child(2){text-align:right;font-weight:650}
+.price td:nth-child(3){text-align:right;color:var(--ink3);width:96px}
+.phr{list-style:none}
+.phr-h{font-size:13px;font-weight:800;color:var(--ink);margin:22px 0 2px;padding-bottom:8px;border-bottom:1.5px solid var(--ink)}
+.phr li{border-bottom:1px solid var(--rule)}
+.phr button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:13px 0;cursor:pointer}
+.phr .ko{font-size:13px;color:var(--ink2)}
+.phr .zh{font-size:19px;font-weight:600;grid-column:1}
+.phr .py{font-size:12px;color:var(--ink3);grid-column:1}
+.phr .ex{grid-row:1 / span 3;grid-column:2;align-self:center;font-size:11px;color:var(--ink3);border:1px solid var(--rule);border-radius:6px;padding:4px 7px}
+.check{list-style:none}
+.check li{border-bottom:1px solid var(--rule)}
+.check label{display:grid;grid-template-columns:24px 1fr;gap:12px;padding:13px 0;cursor:pointer;font-size:14.5px}
+.check input{appearance:none;width:20px;height:20px;border:1.5px solid var(--ink3);border-radius:6px;margin-top:1px;display:grid;place-items:center;cursor:pointer;background:#fff}
+.check input:checked{background:var(--ink);border-color:var(--ink)}
+.check input:checked::after{content:"";width:9px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+.check input:checked + span{color:var(--ink3);text-decoration:line-through}
+.check small{display:block;font-size:12px;color:var(--ink3)}
+.prog{font-size:12px;color:var(--ink3)}
+.sos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.sos a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:12px 14px}
+.sos a b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em}
+.sos a span{font-size:12px;color:var(--ink2)}
+.sos a.wide{grid-column:span 2}
+.sos a.wide b{font-size:16px}
+footer{padding:48px 0 calc(64px + env(safe-area-inset-bottom));font-size:12px;color:var(--ink3);border-top:1px solid var(--rule);margin-top:44px}
+footer p+p{margin-top:6px}
+
+/* overlay */
+.ov-full{position:fixed;inset:0;z-index:2000;background:#fff;display:none;flex-direction:column;justify-content:center;padding:32px 28px calc(32px + env(safe-area-inset-bottom))}
+.ov-full.on{display:flex}
+.ov-full .k{font-size:14px;color:var(--ink3)}
+.ov-full .big{font-size:clamp(32px,10vw,60px);font-weight:700;line-height:1.25;margin-top:12px;word-break:break-all;overflow-wrap:anywhere}
+.ov-full .big small{display:block;font-size:.62em;font-weight:600;margin-top:10px}
+.ov-full .s{font-size:16px;color:var(--ink2);margin-top:16px}
+.ov-full .close{position:absolute;top:calc(16px + env(safe-area-inset-top));right:16px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:1500;display:none;background:var(--ink);color:#fff;text-decoration:none;font-size:13px;font-weight:700;padding:11px 16px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.fab.on{display:inline-flex;align-items:center;gap:8px}
+.fab i{width:7px;height:7px;border-radius:50%;background:var(--live)}
+@media (min-width:760px){:root{--pad:28px}.cover{padding-top:56px}#map{height:460px}}
+@media print{
+  nav.tabs,.fab,.ov-full,.btns,.ev .act,.status,.calc,#pack .note,.phr .ex,.chips,.sec-h .aside,#prog{display:none!important}
+  .facts{margin-top:28px}
+  .ev,.stay,.pass,.mapcard,.places li,.rbox{break-inside:avoid}
+  .pin{box-shadow:none!important}.leaflet-control-zoom{display:none!important}
+}
+
+.vi{font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo",system-ui,sans-serif!important}
+.ov-full .big{font-family:-apple-system,"Pretendard Variable",Pretendard,system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wx{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:16px}
+.wd{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:10px 8px;text-align:center}
+.wd b{display:block;font-size:13px;font-weight:800}
+.wd .t{display:block;font-size:11.5px;color:var(--ink2);margin-top:2px}
+.wd .rb{display:block;height:6px;border-radius:3px;background:#E8E8E4;margin:8px 2px 6px;overflow:hidden}
+.wd .rb em{display:block;height:100%;background:#7AA7E6;border-radius:3px}
+.wd .rb em.hv{background:#2F6FED}
+.wd .l{display:block;font-size:11px;font-weight:700;color:var(--ink2);line-height:1.3}
+.wd .l.ok{color:#12A150}.wd .l.bad{color:#E5484D}
+.decide{margin:14px 0 4px;padding:12px 14px;border-radius:12px;background:#FFF8EC;border:1px solid #F5D9A8;font-size:13.5px;color:var(--ink2);line-height:1.6}
+.decide b{display:inline-block;color:#fff;background:#E08A00;font-size:11px;font-weight:800;border-radius:5px;padding:2px 7px;margin-right:6px;vertical-align:1px}
+.decide strong{color:var(--ink)}
+.who.a{background:#12A150}.who.b{background:#6B7280}
+</style>
+</head>
+<body>
+<header class="cover wrap" id="top">
+  <div class="cover-top">
+    <span class="eyebrow">여행 계획서 · 베트남 다낭</span>
+    <span class="eyebrow">12월 13일 – 17일</span>
+  </div>
+  <h1 class="title">다낭<br>가족여행</h1>
+  <div class="title-zh">Đà Nẵng · Hội An · 2026</div>
+  <p class="tagline">4박 5일 일정표</p>
+  <p class="sub">장인어른 · 장모님 · 와이프 · 환희</p>
+  <a class="status" id="status" href="#d1">
+    <span class="dot"></span>
+    <span><b id="st1">12월 13일 일요일 출발</b><br><span class="s2" id="st2">인천 07:00 출발</span></span>
+    <span class="arrow">→</span>
+  </a>
+  <dl class="facts">
+    <div><dt>기간</dt><dd>4박 5일</dd></div>
+    <div><dt>인원</dt><dd>4명</dd></div>
+    <div><dt>1만동</dt><dd>≈ 505원</dd></div>
+    <div><dt>시차</dt><dd>2시간 느림</dd></div>
+  </dl>
+</header>
+
+<nav class="tabs" aria-label="목차">
+  <div class="wrap">
+    <a href="#plan">개요</a>
+    <a href="#wx">날씨</a>
+    <a href="#where">지도·주소</a>
+    <a href="#d1">1일차</a>
+    <a href="#d2">2일차</a>
+    <a href="#d3">3일차</a>
+    <a href="#d4">4일차</a>
+    <a href="#d5">5일차</a>
+    <a href="#book">항공·숙소</a>
+    <a href="#move">교통</a>
+    <a href="#money">돈</a>
+    <a href="#talk">회화</a>
+    <a href="#pack">준비물</a>
+    <a href="#sos">긴급</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section id="plan">
+  <div class="sec-h"><span class="no">00</span><h2>한눈에</h2><span class="aside">누르면 그날로 이동</span></div>
+  <div class="ov">
+    <a href="#d1" style="--dc:#F76B15"><span class="d">1일차<b>12.13</b></span><span><h3>도착 · 마사지 · 한시장 · 용다리 불쇼</h3><p><i class="hdot"></i>숙소: 브릴리언트 호텔 (한강변, 한시장 옆)</p></span><span class="chev">›</span></a>
+    <a href="#d2" style="--dc:#0E9F8E"><span class="d">2일차<b>12.14</b></span><span><h3>바나힐 → 하얏트로 이동</h3><p><i class="hdot"></i>비·안개면 시내 박물관 · 미케비치 카페로 · 숙소: 하얏트</p></span><span class="chev">›</span></a>
+    <a href="#d3" style="--dc:#E5484D"><span class="d">3일차<b>12.15</b></span><span><h3>리조트 휴식 · 마블마운틴 · 호이안 야경</h3><p><i class="hdot"></i>숙소: 하얏트 리젠시</p></span><span class="chev">›</span></a>
+    <a href="#d4" style="--dc:#5B5BD6"><span class="d">4일차<b>12.16</b></span><span><h3>날씨 보고 고르는 날</h3><p><i class="hdot"></i>바나힐 다시 시도 또는 리조트 · 미케비치 · 숙소: 하얏트</p></span><span class="chev">›</span></a>
+    <a href="#d5" style="--dc:#D6409F"><span class="d">5일차<b>12.17</b></span><span><h3>해변 산책 · 귀국</h3><p><i class="hdot"></i>11시 체크아웃 · 14:15 비행기</p></span><span class="chev">›</span></a>
+  </div>
+</section>
+
+<section id="wx">
+  <div class="sec-h"><span class="no">01</span><h2>날씨와 일정 바꾸기</h2><span class="aside">12월 6일 발표 예보</span></div>
+  <div class="wx">
+    <div class="wd"><b>13 일</b><span class="t">30° / 23°</span><i class="rb"><em style="width:25%"></em></i><span class="l ok">비 조금</span></div>
+    <div class="wd"><b>14 월</b><span class="t">30° / 23°</span><i class="rb"><em style="width:75%"></em></i><span class="l">약한 비 길게</span></div>
+    <div class="wd"><b>15 화</b><span class="t">29° / 22°</span><i class="rb"><em style="width:75%" class="hv"></em></i><span class="l bad">강한 비 가능</span></div>
+    <div class="wd"><b>16 수</b><span class="t">29° / 22°</span><i class="rb"><em style="width:100%" class="hv"></em></i><span class="l bad">하루 종일 비</span></div>
+    <div class="wd"><b>17 목</b><span class="t">29° / 22°</span><i class="rb"><em style="width:60%"></em></i><span class="l">약한 비</span></div>
+  </div>
+  <p class="note">막대는 하루 중 비 오는 시간. 15·16일은 예보 확실성이 낮음. 12월 다낭은 우기 끝자락이라 비가 와도 대부분 약하게 오락가락한다.</p>
+  <ul class="rows" style="margin-top:10px">
+    <li><b>바나힐</b><p><strong>안개 없고 비 약한 날 오전</strong>에만. 해발 1,487m라 산 위는 시내보다 훨씬 춥고, 악천후면 케이블카가 멈춘다. 전날 밤 예보랑 Sun World 공지를 보고 결정. 기본은 2일차, 안 되면 4일차.</p></li>
+    <li><b>호이안</b><p>등불 켜지는 <strong>저녁</strong>이 핵심이라 약한 비는 우산 쓰고 그대로 간다. 강한 비면 3일차와 4일차를 바꾼다.</p></li>
+    <li><b>비 오는 날</b><p>마블마운틴 동굴(하얏트 옆), 참 조각 박물관, 리조트 수영장·스파, 해변 카페. 부모님 컨디션 따라 리조트에서 쉬는 날로 써도 충분.</p></li>
+  </ul>
+</section>
+
+<section id="where">
+  <div class="sec-h"><span class="no">02</span><h2>지도 · 갈 곳 주소</h2><span class="aside">핀 누르면 상세</span></div>
+  <div class="chips" id="chips">
+    <button class="on" data-d="all">전체</button>
+    <button data-d="d1">1일차</button>
+    <button data-d="d2">2일차</button>
+    <button data-d="d3">3일차</button>
+    <button data-d="d4">4일차</button>
+    <button data-d="d5">5일차</button>
+  </div>
+  <div id="map"><div class="fallback">지도를 불러오는 중…</div></div>
+  <div class="route" id="mapRoute"></div>
+  <ul class="places" id="places"></ul>
+  <p class="note">주소는 그대로 그랩·택시 기사님께 보여주면 된다. '주소 보여주기'를 누르면 크게 뜬다.</p>
+</section>
+
+<!-- 1일차 -->
+<section id="d1" class="day" style="--dc:#F76B15">
+  <div class="day-h">
+    <div class="meta"><span class="dn">1일차</span><span>12월 13일 일요일</span></div>
+    <h2>도착 · 마사지 · 한시장 · 용다리 불쇼</h2>
+    <div class="sbox" data-stay="d1"></div>
+    <div class="rbox" data-route="d1"></div>
+    <div class="rule"></div>
+  </div>
+  <ol class="tl">
+    <li class="ev" data-t="2026-12-13T05:00:00+09:00"><time>05:00<small>한국</small></time><div>
+      <h4>인천공항 도착<span class="tag-now">지금</span></h4>
+      <p>출발 2시간 전. 부모님 짐 부치고 출국 심사까지 여유 있게.</p></div></li>
+    <li class="ev key" data-t="2026-12-13T07:00:00+09:00"><time>07:00<small>한국</small></time><div>
+      <h4>인천 → 다낭 · 비엣젯 VJ879<span class="tag-now">지금</span></h4>
+      <p>현지 시각 10:05 도착. 다낭은 한국보다 2시간 느리다.</p></div></li>
+    <li class="ev" data-t="2026-12-13T10:05:00+07:00"><time>10:05</time><div>
+      <h4><span class="mini">1</span>다낭공항 도착 · 입국<span class="tag-now">지금</span></h4>
+      <p>한국인은 비자 없이 45일까지 체류 가능(여권 남은 기간 6개월 이상). 짐 찾고 나오면 30분–1시간.</p></div></li>
+    <li class="ev key" data-t="2026-12-13T11:00:00+07:00"><time>11:00</time><div>
+      <h4>더힐스파 픽업 차량<span class="tag-now">지금</span></h4>
+      <p>스파에서 공항으로 데리러 온다. 시내까지 차로 15분 정도. 캐리어는 스파에 무료로 맡기면 된다.</p></div></li>
+    <li class="ev key" data-t="2026-12-13T11:30:00+07:00"><time>11:30</time><div>
+      <h4><span class="mini">2</span>더힐스파 · 90분 마사지<span class="tag-now">지금</span></h4>
+      <p>비행 피로 푸는 첫 일정. 마사지 끝나고 샤워도 무료.</p>
+      <div class="info"><span>10:30–23:00</span><span>아로마 90분 69만동 정도</span><span>한시장에서 걸어서 1분</span></div>
+      <div class="addr"><span>주소</span>51 Nguyễn Thái Học, Hải Châu, Đà Nẵng</div>
+      <div class="act"><button class="btn" data-show="spa">주소 보여주기</button><a class="btn" data-q="DaNang The Hill Spa 51 Nguyễn Thái Học">구글맵</a></div></div></li>
+    <li class="ev key" data-t="2026-12-13T13:00:00+07:00"><time>13:00</time><div>
+      <h4>점심<span class="tag-now">지금</span></h4>
+      <p>같은 건물 1층 베트남 식당 '냐고비엣'이 제일 편하다. 게살볶음밥, 반쎄오, 쌀국수처럼 부모님도 무난한 메뉴.</p></div></li>
+    <li class="ev key" data-t="2026-12-13T14:00:00+07:00"><time>14:00</time><div>
+      <h4><span class="mini">3</span>한시장 · 핑크 성당<span class="tag-now">지금</span></h4>
+      <p>스파에서 걸어서 1분. 1층은 건망고·커피·기념품, 2층은 옷·라탄백. 값은 부르는 대로 주지 말고 흥정.</p>
+      <div class="info"><span>06:00–19:00</span><span>무료</span><span>성당은 한시장 건너편 걸어서 3분</span></div>
+      <div class="addr"><span>주소</span>Chợ Hàn, 119 Trần Phú, Hải Châu</div>
+      <div class="act"><button class="btn" data-show="han">주소 보여주기</button><a class="btn" data-q="Chợ Hàn Đà Nẵng">구글맵</a></div></div></li>
+    <li class="ev" data-t="2026-12-13T15:30:00+07:00"><time>15:30</time><div>
+      <h4><span class="mini h">숙1</span>브릴리언트 호텔 체크인<span class="tag-now">지금</span></h4>
+      <p>스파에서 짐 찾아서 이동. 걸어서 3분 거리지만 캐리어 있으면 스파에 숙소까지 드랍 부탁하기. 저녁 전까지 푹 쉬기.</p>
+      <div class="addr"><span>주소</span>162 Bạch Đằng, Hải Châu, Đà Nẵng</div>
+      <div class="act"><button class="btn" data-show="br">주소 보여주기</button><a class="btn" data-q="Brilliant Hotel Danang">구글맵</a></div></div></li>
+    <li class="ev key" data-t="2026-12-13T18:30:00+07:00"><time>18:30</time><div>
+      <h4>저녁 · 한강변 산책<span class="tag-now">지금</span></h4>
+      <p>호텔이 한강 바로 앞이라 강변 따라 걷기 좋다. 다리마다 조명이 켜진다.</p></div></li>
+    <li class="ev key" data-t="2026-12-13T21:00:00+07:00"><time>21:00</time><div>
+      <h4><span class="mini">4</span>용다리 불쇼 (선택)<span class="tag-now">지금</span></h4>
+      <p>금·토·일 밤 9시에만. 용 머리에서 불을 뿜고 물을 뿜는 15분짜리 쇼. 일요일이라 딱 맞는다. 새벽부터 움직인 날이라 부모님 컨디션 봐서.</p>
+      <div class="info"><span>무료</span><span>호텔에서 그랩 5분, 용 머리 쪽(동쪽 끝)이 잘 보임</span></div>
+      <div class="act"><a class="btn" data-q="Cầu Rồng Đà Nẵng">구글맵</a></div></div></li>
+  </ol>
+</section>
+
+<!-- 2일차 -->
+<section id="d2" class="day" style="--dc:#0E9F8E">
+  <div class="day-h">
+    <div class="meta"><span class="dn">2일차</span><span>12월 14일 월요일</span></div>
+    <h2>바나힐 → 하얏트로 이동</h2>
+    <div class="sbox" data-stay="d2"></div>
+    <div class="rbox" data-route="d2"></div>
+    <div class="rule"></div>
+  </div>
+  <div class="decide"><b>전날 밤에 정하기</b> 바나힐 쪽 안개·비가 심하면 B안. 숙소 옮기는 날이라 짐 싣고 다닐 <strong>7인승 차량+기사 하루 대절</strong>이 제일 편하다(호텔 프런트나 클룩에서 예약).</div>
+  <ol class="tl">
+    <li class="ev" data-t="2026-12-14T07:00:00+07:00"><time>07:00</time><div>
+      <h4><span class="who a">A 맑으면</span>조식 · 체크아웃<span class="tag-now">지금</span></h4>
+      <p>짐은 대절 차량 트렁크에 싣고 출발.</p></div></li>
+    <li class="leg"><span></span><div class="lg">브릴리언트 → 바나힐 케이블카 역 <span class="dur">차로 45–60분</span></div></li>
+    <li class="ev key" data-t="2026-12-14T08:30:00+07:00"><time>08:30</time><div>
+      <h4><span class="who a">A 맑으면</span><span class="mini">5</span>바나힐<span class="tag-now">지금</span></h4>
+      <p>케이블카 타고 산 정상으로. 골든브릿지(거대한 손이 받친 다리)는 사람 몰리기 전 오전 10시 전에, 그다음 프렌치 빌리지와 꽃정원.</p>
+      <div class="info"><span>08:00–22:00 (케이블카는 날씨 따라 멈춤)</span><span>성인 100만동 · 70세 이상 80만동</span><span>점심 뷔페 포함권 130만동</span></div>
+      <div class="addr"><span>주소</span>Sun World Ba Na Hills, Hòa Ninh, Hòa Vang, Đà Nẵng</div>
+      <div class="act"><button class="btn" data-show="bana">주소 보여주기</button><a class="btn" data-q="Sun World Ba Na Hills cable car station">구글맵</a></div></div></li>
+    <li class="ev" data-t="2026-12-14T12:00:00+07:00"><time>12:00</time><div>
+      <h4><span class="who a">A 맑으면</span>정상에서 점심 뷔페 → 하산<span class="tag-now">지금</span></h4>
+      <p>뷔페 포함권이면 따로 살 필요 없음. 13시 반쯤 케이블카로 내려와서 하얏트로.</p></div></li>
+    <li class="leg"><span></span><div class="lg">바나힐 → 하얏트 리젠시 <span class="dur">차로 1시간 정도</span></div></li>
+    <li class="ev" data-t="2026-12-14T09:00:00+07:00"><time>09:00</time><div>
+      <h4><span class="who b">B 비 오면</span>느긋하게 조식 · 참 조각 박물관<span class="tag-now">지금</span></h4>
+      <p>호텔에서 그랩 5분. 고대 참파 왕국 사암 조각 모음, 1–2시간이면 충분하다.</p>
+      <div class="info"><span>07:30–17:00</span><span>6만동</span></div>
+      <div class="addr"><span>주소</span>Bảo tàng Điêu khắc Chăm, 2 Bạch Đằng, Hải Châu</div>
+      <div class="act"><button class="btn" data-show="cham">주소 보여주기</button><a class="btn" data-q="Museum of Cham Sculpture Da Nang">구글맵</a></div></div></li>
+    <li class="ev" data-t="2026-12-14T11:30:00+07:00"><time>11:30</time><div>
+      <h4><span class="who b">B 비 오면</span>체크아웃 · 점심 → 미케비치 카페<span class="tag-now">지금</span></h4>
+      <p>12시 체크아웃. 점심 먹고 미케비치 쪽 해변 카페에서 바다 보며 쉬다가 하얏트로(미케비치 → 하얏트 차로 15분).</p>
+      <div class="act"><a class="btn" data-q="Bãi biển Mỹ Khê">구글맵</a></div></div></li>
+    <li class="ev key" data-t="2026-12-14T15:00:00+07:00"><time>15:00</time><div>
+      <h4><span class="mini h">숙2</span>하얏트 리젠시 체크인<span class="tag-now">지금</span></h4>
+      <p>여기서 3박. 저녁은 리조트 안에서 편하게.</p>
+      <div class="addr"><span>주소</span>5 Trường Sa, Ngũ Hành Sơn, Đà Nẵng</div>
+      <div class="act"><button class="btn" data-show="hy">주소 보여주기</button><a class="btn" data-q="Hyatt Regency Danang Resort and Spa">구글맵</a></div></div></li>
+  </ol>
+</section>
+
+<!-- 3일차 -->
+<section id="d3" class="day" style="--dc:#E5484D">
+  <div class="day-h">
+    <div class="meta"><span class="dn">3일차</span><span>12월 15일 화요일</span></div>
+    <h2>리조트 휴식 · 마블마운틴 · 호이안 야경</h2>
+    <div class="sbox" data-stay="d3"></div>
+    <div class="rbox" data-route="d3"></div>
+    <div class="rule"></div>
+  </div>
+  <div class="decide"><b>비가 세게 오면</b> 이날은 리조트에서 쉬고 호이안은 4일차 저녁으로 넘긴다.</div>
+  <ol class="tl">
+    <li class="ev" data-t="2026-12-15T08:00:00+07:00"><time>오전</time><div>
+      <h4>리조트에서 쉬기<span class="tag-now">지금</span></h4>
+      <p>조식 천천히, 수영장·해변 산책. 점심도 리조트에서.</p></div></li>
+    <li class="ev key" data-t="2026-12-15T14:00:00+07:00"><time>14:00</time><div>
+      <h4><span class="mini">6</span>마블마운틴 (오행산)<span class="tag-now">지금</span></h4>
+      <p>하얏트에서 차로 5분. 대리석 산 다섯 개 중 투이선(水山)에 오른다. 엘리베이터로 중간까지 올라가서 현공 동굴만 봐도 충분. 비 오면 계단이 미끄러우니 무리하지 말기.</p>
+      <div class="info"><span>07:00–17:00</span><span>입장 4만동 · 엘리베이터 왕복 3만동</span><span>1시간 반 정도</span></div>
+      <div class="addr"><span>주소</span>81 Huyền Trân Công Chúa, Ngũ Hành Sơn</div>
+      <div class="act"><button class="btn" data-show="mm">주소 보여주기</button><a class="btn" data-q="Marble Mountains Da Nang">구글맵</a></div></div></li>
+    <li class="leg"><span></span><div class="lg">마블마운틴 → 호이안 올드타운 <span class="dur">차로 25–30분</span></div></li>
+    <li class="ev key" data-t="2026-12-15T16:00:00+07:00"><time>16:00</time><div>
+      <h4><span class="mini">7</span>호이안 올드타운<span class="tag-now">지금</span></h4>
+      <p>올드타운은 차가 못 들어가서 입구에서 내린다. 16:15 전통 공연, 16:30 다도 체험을 입장권으로 볼 수 있다. 17시 15분쯤 해가 지면 등불이 켜진다.</p>
+      <div class="info"><span>입장권 12만동 (5곳) · 8만동 (3곳)</span><span>보행자 전용 09:00–21:00</span></div>
+      <div class="addr"><span>주소</span>Phố cổ Hội An · Chùa Cầu (내원교)</div>
+      <div class="act"><button class="btn" data-show="ha">주소 보여주기</button><a class="btn" data-q="Japanese Covered Bridge Hoi An">구글맵</a></div></div></li>
+    <li class="ev key" data-t="2026-12-15T17:30:00+07:00"><time>17:30</time><div>
+      <h4>투본강 소원배 · 등불<span class="tag-now">지금</span></h4>
+      <p>강에 작은 등불 띄우는 나룻배. 1척에 1–3명이라 4명이면 2척이나 큰 배로 흥정.</p>
+      <div class="info"><span>16:00–21:30</span><span>1척 17만동 정도</span></div></div></li>
+    <li class="ev" data-t="2026-12-15T18:30:00+07:00"><time>18:30</time><div>
+      <h4>호이안에서 저녁 → 하얏트 복귀<span class="tag-now">지금</span></h4>
+      <p>강변 식당에서 저녁. 20시 반쯤 그랩으로 돌아오면 30분.</p></div></li>
+  </ol>
+</section>
+
+<!-- 4일차 -->
+<section id="d4" class="day" style="--dc:#5B5BD6">
+  <div class="day-h">
+    <div class="meta"><span class="dn">4일차</span><span>12월 16일 수요일</span></div>
+    <h2>날씨 보고 고르는 날</h2>
+    <div class="sbox" data-stay="d4"></div>
+    <div class="rbox" data-route="d4"></div>
+    <div class="rule"></div>
+  </div>
+  <div class="decide"><b>세 가지 중 하나</b> ① 2일차에 바나힐 못 갔고 날씨 괜찮으면 바나힐 ② 3일차에 호이안 못 갔으면 호이안 저녁 ③ 비 오면 리조트 + 미케비치.</div>
+  <ol class="tl">
+    <li class="ev" data-t="2026-12-16T08:00:00+07:00"><time>08:00</time><div>
+      <h4><span class="who a">맑으면</span>바나힐 다시 시도<span class="tag-now">지금</span></h4>
+      <p>하얏트에서 차로 1시간 정도. 2일차 A안과 같은 순서로 오전에 다녀오기.</p></div></li>
+    <li class="ev" data-t="2026-12-16T10:00:00+07:00"><time>오전</time><div>
+      <h4><span class="who b">비 오면</span>리조트 스파 · 수영장<span class="tag-now">지금</span></h4>
+      <p>부모님 쉬는 날. 하얏트 안 스파나 카페에서.</p></div></li>
+    <li class="ev key" data-t="2026-12-16T15:00:00+07:00"><time>15:00</time><div>
+      <h4><span class="mini">8</span>미케비치 산책 · 해변 카페<span class="tag-now">지금</span></h4>
+      <p>비 그친 틈에. 다낭 대표 해변으로 모래사장이 길다. 우기엔 파도가 세서 붉은 깃발이면 수영 금지.</p>
+      <div class="info"><span>하얏트에서 차로 15분</span></div>
+      <div class="addr"><span>주소</span>Bãi biển Mỹ Khê, Võ Nguyên Giáp, Đà Nẵng</div>
+      <div class="act"><button class="btn" data-show="mk">주소 보여주기</button><a class="btn" data-q="Bãi biển Mỹ Khê">구글맵</a></div></div></li>
+    <li class="ev key" data-t="2026-12-16T18:30:00+07:00"><time>18:30</time><div>
+      <h4>마지막 밤 저녁<span class="tag-now">지금</span></h4>
+      <p>미케비치 해산물 식당이나 리조트에서. 다음 날 짐 정리.</p></div></li>
+  </ol>
+</section>
+
+<!-- 5일차 -->
+<section id="d5" class="day" style="--dc:#D6409F">
+  <div class="day-h">
+    <div class="meta"><span class="dn">5일차</span><span>12월 17일 목요일</span></div>
+    <h2>해변 산책 · 귀국</h2>
+    <div class="sbox" data-stay="d5"></div>
+    <div class="rbox" data-route="d5"></div>
+    <div class="rule"></div>
+  </div>
+  <ol class="tl">
+    <li class="ev" data-t="2026-12-17T07:30:00+07:00"><time>07:30</time><div>
+      <h4>조식 · 리조트 해변 산책<span class="tag-now">지금</span></h4>
+      <p>짐 정리는 10시 반까지.</p></div></li>
+    <li class="ev key" data-t="2026-12-17T11:00:00+07:00"><time>11:00</time><div>
+      <h4>체크아웃 → 다낭공항<span class="tag-now">지금</span></h4>
+      <p>하얏트에서 공항까지 차로 25분 정도. 11시 반 도착이면 출발 2시간 45분 전이라 넉넉하다.</p></div></li>
+    <li class="ev key" data-t="2026-12-17T14:15:00+07:00"><time>14:15</time><div>
+      <h4><span class="mini">1</span>다낭 → 인천 · 제주항공 7C2212<span class="tag-now">지금</span></h4>
+      <p>한국 시각 20:40 인천 도착.</p></div></li>
+  </ol>
+</section>
+
+<section id="book">
+  <div class="sec-h"><span class="no">03</span><h2>항공 · 숙소</h2></div>
+  <div class="pass">
+    <div class="pass-top"><span><b>가는 편</b> · 12월 13일 일</span><span>비엣젯 VJ879 · 4명</span></div>
+    <div class="pass-main">
+      <div><div class="code">인천</div><div class="tm">07:00</div><div class="pl">한국 시각</div></div>
+      <div class="mid">5시간 5분<span class="line"></span></div>
+      <div class="right"><div class="code">다낭</div><div class="tm">10:05</div><div class="pl">현지 시각</div></div>
+    </div>
+  </div>
+  <div class="pass">
+    <div class="pass-top"><span><b>오는 편</b> · 12월 17일 목</span><span>제주항공 7C2212 · 4명</span></div>
+    <div class="pass-main">
+      <div><div class="code">다낭</div><div class="tm">14:15</div><div class="pl">현지 시각</div></div>
+      <div class="mid">4시간 25분<span class="line"></span></div>
+      <div class="right"><div class="code">인천</div><div class="tm">20:40</div><div class="pl">한국 시각</div></div>
+    </div>
+  </div>
+  <p class="note">아고다 여행 일정 기준. 터미널은 각 전자항공권에서 확인.</p>
+
+  <div class="stay">
+    <div class="when">1박 · 12월 13일 일 → 14일 월 · 객실 2개</div>
+    <h3>브릴리언트 호텔 다낭</h3>
+    <div class="zh">Brilliant Hotel Danang</div>
+    <dl>
+      <dt>주소</dt><dd>162 Bạch Đằng, Hải Châu, Đà Nẵng</dd>
+      <dt>위치</dt><dd>한강변. 한시장·핑크 성당·더힐스파 모두 걸어서 3분 안</dd>
+      <dt>시간</dt><dd>체크인 14:00 · 체크아웃 12:00</dd>
+      <dt>전화</dt><dd>+84 236 3222 999</dd>
+    </dl>
+    <div class="btns">
+      <button class="btn primary" data-show="br">주소 보여주기</button>
+      <a class="btn" data-q="Brilliant Hotel Danang">구글맵</a>
+      <a class="btn" href="tel:+842363222999">전화</a>
+    </div>
+  </div>
+  <div class="stay">
+    <div class="when">3박 · 12월 14일 월 → 17일 목 · 객실 2개</div>
+    <h3>하얏트 리젠시 다낭 리조트 앤 스파</h3>
+    <div class="zh">Hyatt Regency Danang Resort and Spa</div>
+    <dl>
+      <dt>주소</dt><dd>5 Trường Sa, Ngũ Hành Sơn, Đà Nẵng</dd>
+      <dt>위치</dt><dd>논느억 해변 앞. 마블마운틴 차로 5분, 호이안 30분, 공항 25분</dd>
+      <dt>시간</dt><dd>체크인 15:00 · 체크아웃 11:00</dd>
+      <dt>전화</dt><dd>+84 236 3981 234</dd>
+    </dl>
+    <div class="btns">
+      <button class="btn primary" data-show="hy">주소 보여주기</button>
+      <a class="btn" data-q="Hyatt Regency Danang Resort and Spa">구글맵</a>
+      <a class="btn" href="tel:+842363981234">전화</a>
+    </div>
+  </div>
+</section>
+
+<section id="move">
+  <div class="sec-h"><span class="no">04</span><h2>교통</h2></div>
+  <ul class="rows">
+    <li><b>그랩</b><p>다낭은 거의 그랩으로 다닌다. 4명이 캐리어까지 있으면 <strong>7인승</strong>으로 부르기. 앱에 카드 등록해두면 현금 필요 없음.</p></li>
+    <li><b>차량 대절</b><p>바나힐 가는 날은 왕복 2시간에 짐까지 있으니 <strong>기사 포함 7인승 하루 대절</strong>이 편하다. 호텔 프런트나 클룩에서 예약.</p></li>
+    <li><b>택시</b><p>초록색 전기차 택시(Xanh SM)도 많다. 미터기 켜는지 확인.</p></li>
+    <li><b>거리 감</b><p>시내 ↔ 공항 15분 · 하얏트 ↔ 공항 25분 · 하얏트 ↔ 호이안 30분 · 시내 ↔ 바나힐 45–60분.</p></li>
+  </ul>
+</section>
+
+<section id="money">
+  <div class="sec-h"><span class="no">05</span><h2>돈</h2><span class="aside">12월 6일 기준 1만동 ≈ 505원</span></div>
+  <div class="calc">
+    <div><label for="twd">베트남 동</label><input id="twd" inputmode="decimal" value="100,000"></div>
+    <span class="eq">=</span>
+    <div><label for="krw">원</label><input id="krw" inputmode="decimal" value="5,050"></div>
+  </div>
+  <p class="note">암산은 0 하나 빼고 반으로. 10만동 ≈ 5천원, 100만동 ≈ 5만원.</p>
+  <table class="price">
+    <tr><td>더힐스파 아로마 90분</td><td>69만동</td><td>≈ 3.5만원</td></tr>
+    <tr><td>바나힐 성인</td><td>100만동</td><td>≈ 5만원</td></tr>
+    <tr><td>호이안 입장권 (5곳)</td><td>12만동</td><td>≈ 6천원</td></tr>
+    <tr><td>호이안 소원배 1척</td><td>17만동</td><td>≈ 8.6천원</td></tr>
+    <tr><td>마블마운틴 + 엘리베이터 왕복</td><td>7만동</td><td>≈ 3.5천원</td></tr>
+    <tr><td>로컬 쌀국수 한 그릇</td><td>5–6만동</td><td>≈ 3천원</td></tr>
+  </table>
+  <ul class="rows" style="margin-top:8px">
+    <li><b>현금</b><p>한시장·호이안 노점·소원배는 현금. 0이 많아서 10만동·50만동 지폐 헷갈리지 않게 따로 보관.</p></li>
+    <li><b>흥정</b><p>한시장은 부르는 값의 절반쯤에서 시작해서 맞추기.</p></li>
+    <li><b>카드</b><p>호텔·리조트·큰 식당은 카드 된다. 결제 통화는 <strong>동(VND)</strong>으로.</p></li>
+  </ul>
+</section>
+
+<section id="talk">
+  <div class="sec-h"><span class="no">06</span><h2>회화</h2><span class="aside">누르면 크게 보여줌</span></div>
+  <p class="note" style="margin-top:12px">베트남어는 성조가 있어서 발음이 잘 안 통한다. 그럴 땐 '보여주기' 눌러서 화면을 보여주자.</p>
+</section>
+
+<section id="pack">
+  <div class="sec-h"><span class="no">07</span><h2>준비물</h2><span class="aside prog" id="prog">0 / 0</span></div>
+  <p class="note" style="margin:10px 0 2px">체크한 건 각자 폰에 저장된다.</p>
+  <ul class="check" id="checklist">
+    <li><label><input type="checkbox" data-k="passport"><span>여권 4개<small>남은 유효기간 6개월 이상 (무비자 45일 조건)</small></span></label></li>
+    <li><label><input type="checkbox" data-k="rain"><span>우비 · 접이식 우산<small>12월은 우기 끝자락, 거의 매일 비 소식</small></span></label></li>
+    <li><label><input type="checkbox" data-k="jacket"><span>얇은 긴팔 · 바람막이<small>바나힐 정상은 15℃ 아래로 내려가는 날도 있음</small></span></label></li>
+    <li><label><input type="checkbox" data-k="shoes"><span>미끄럽지 않은 신발 · 샌들<small>마블마운틴 돌계단, 비 오는 날 대비</small></span></label></li>
+    <li><label><input type="checkbox" data-k="swim"><span>수영복<small>하얏트 수영장</small></span></label></li>
+    <li><label><input type="checkbox" data-k="cash"><span>현금 (동) 조금<small>한시장 · 호이안 노점 · 소원배</small></span></label></li>
+    <li><label><input type="checkbox" data-k="grab"><span>그랩 앱 설치 · 카드 등록</span></label></li>
+    <li><label><input type="checkbox" data-k="esim"><span>이심 또는 로밍</span></label></li>
+    <li><label><input type="checkbox" data-k="med"><span>부모님 드시는 약 · 상비약 · 모기 기피제</span></label></li>
+    <li><label><input type="checkbox" data-k="plug"><span>멀티 어댑터 1개<small>220V라 한국 충전기 대부분 그대로 쓰지만 혹시 몰라서</small></span></label></li>
+    <li><label><input type="checkbox" data-k="insure"><span>여행자보험 (부모님 포함)</span></label></li>
+  </ul>
+</section>
+
+<section id="sos">
+  <div class="sec-h"><span class="no">08</span><h2>긴급 연락처</h2><span class="aside">누르면 전화</span></div>
+  <div class="sos">
+    <a href="tel:113"><b>113</b><span>경찰</span></a>
+    <a href="tel:115"><b>115</b><span>구급차</span></a>
+    <a class="wide" href="tel:+842363566100"><b>+84 23 6356 6100</b><span>주다낭 대한민국 총영사관 · 근무시간</span></a>
+    <a class="wide" href="tel:+82232100404"><b>+82 2 3210 0404</b><span>영사콜센터 · 24시간 · 베트남어 통역</span></a>
+    <a class="wide" href="tel:+842363711111"><b>+84 236 3711 111</b><span>빈멕 다낭 국제병원</span></a>
+  </div>
+  <p class="note">현지 긴급전화는 베트남어로만 받는 경우가 많다. 호텔 프런트에 대신 불러달라고 하는 게 빠르다.</p>
+</section>
+
+<footer>
+  <p>예보·운영시간·요금·환율은 12월 6–7일 기준. 현지에서 바뀔 수 있음.</p>
+  <p>지도 © Esri · OpenStreetMap 기여자</p>
+  <p>다낭 가족여행 · 2026년 12월 13–17일</p>
+</footer>
+</main>
+
+<a class="fab" id="fab" href="#d1"><i></i><span id="fabt">오늘 일정</span></a>
+
+<div class="ov-full" id="overlay" role="dialog" aria-modal="true">
+  <button class="btn close" id="ovClose">닫기</button>
+  <div class="k" id="ovK"></div>
+  <div class="big" id="ovBig"></div>
+  <div class="s" id="ovS"></div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+  var P={
+    apt:{n:'1',ko:'다낭 국제공항',vi:'Sân bay quốc tế Đà Nẵng',addr:'Sân bay quốc tế Đà Nẵng (Ga quốc tế)',ll:[16.0556,108.2033],q:'Da Nang International Airport',days:'1일차 도착 · 5일차 출국'},
+    spa:{n:'2',ko:'더힐스파',vi:'DaNang The Hill Spa',addr:'51 Nguyễn Thái Học, Hải Châu, Đà Nẵng',ll:[16.06799,108.22323],q:'DaNang The Hill Spa 51 Nguyễn Thái Học',days:'1일차 11:30 · 90분 마사지'},
+    han:{n:'3',ko:'한시장 · 핑크 성당',vi:'Chợ Hàn · Nhà thờ Chính tòa',addr:'Chợ Hàn, 119 Trần Phú, Hải Châu, Đà Nẵng',ll:[16.06835,108.22428],q:'Chợ Hàn Đà Nẵng',days:'1일차 14:00'},
+    br:{n:'숙1',h:1,ko:'브릴리언트 호텔 (숙소1)',vi:'Brilliant Hotel Danang',addr:'162 Bạch Đằng, Hải Châu, Đà Nẵng',ll:[16.06674,108.22466],q:'Brilliant Hotel Danang',days:'1일차 숙박 (12/13–14)'},
+    drg:{n:'4',ko:'용다리 불쇼',vi:'Cầu Rồng',addr:'Cầu Rồng (đầu rồng), Võ Văn Kiệt, Đà Nẵng',ll:[16.06117,108.2279],q:'Cầu Rồng Đà Nẵng',days:'1일차 21:00 (금·토·일만)'},
+    cham:{n:'B',ko:'참 조각 박물관 (비 올 때)',vi:'Bảo tàng Điêu khắc Chăm',addr:'2 Bạch Đằng, Hải Châu, Đà Nẵng',ll:[16.06012,108.22308],q:'Museum of Cham Sculpture Da Nang',days:'2일차 B안'},
+    bana:{n:'5',ko:'바나힐',vi:'Sun World Ba Na Hills',addr:'Ga cáp treo Bà Nà, Hòa Ninh, Hòa Vang, Đà Nẵng',ll:[15.9967,107.9950],q:'Sun World Ba Na Hills cable car station',days:'2일차 A안 · 안 되면 4일차'},
+    hy:{n:'숙2',h:1,ko:'하얏트 리젠시 (숙소2)',vi:'Hyatt Regency Danang Resort and Spa',addr:'5 Trường Sa, Ngũ Hành Sơn, Đà Nẵng',ll:[16.01301,108.26420],q:'Hyatt Regency Danang Resort and Spa',days:'2–4일차 숙박 (12/14–17)'},
+    mm:{n:'6',ko:'마블마운틴 (오행산)',vi:'Ngũ Hành Sơn',addr:'81 Huyền Trân Công Chúa, Ngũ Hành Sơn, Đà Nẵng',ll:[16.0035,108.2625],q:'Marble Mountains Da Nang',days:'3일차 14:00'},
+    ha:{n:'7',ko:'호이안 올드타운',vi:'Phố cổ Hội An',addr:'Phố cổ Hội An · Chùa Cầu',ll:[15.87715,108.3260],q:'Japanese Covered Bridge Hoi An',days:'3일차 16:00 · 비 많이 오면 4일차'},
+    mk:{n:'8',ko:'미케비치',vi:'Bãi biển Mỹ Khê',addr:'Bãi biển Mỹ Khê, Võ Nguyên Giáp, Đà Nẵng',ll:[16.06,108.2468],q:'Bãi biển Mỹ Khê',days:'2일차 B안 · 4일차'}
+  };
+  var PC={apt:'#3A3A38',spa:'#F76B15',han:'#F76B15',br:'#F76B15',drg:'#F76B15',cham:'#0E9F8E',bana:'#0E9F8E',hy:'#0E9F8E',mm:'#E5484D',ha:'#E5484D',mk:'#5B5BD6'};
+  var DAYC={d1:'#F76B15',d2:'#0E9F8E',d3:'#E5484D',d4:'#5B5BD6',d5:'#D6409F'};
+  var TR={d1:[{k:['apt','spa','han','br','drg','br']}],
+    d2:[{who:'A 맑으면',c:'a',k:['br','bana','hy']},{who:'B 비 오면',c:'b',k:['br','cham','mk','hy']}],
+    d3:[{k:['hy','mm','ha','hy']}],
+    d4:[{who:'맑으면',c:'a',k:['hy','bana','hy']},{who:'비 오면',c:'b',k:['hy','mk','hy']}],
+    d5:[{k:['hy','apt']}]};
+  var SHORT={apt:'공항',spa:'더힐스파',han:'한시장',br:'숙소1',drg:'용다리',cham:'참 박물관',bana:'바나힐',hy:'숙소2',mm:'마블마운틴',ha:'호이안',mk:'미케비치'};
+  var FIT={d1:['spa','han','br','drg'],d2:['br','bana','hy'],d3:['hy','mm','ha'],d4:['hy','bana','mk'],d5:['hy','apt']};
+  var NOTE={};
+  var STAY={
+    d1:{k:'br',lab:'오늘 밤 숙소',t:'브릴리언트 호텔 (숙소1)',nt:'체크인 14:00 · 한강변, 한시장 걸어서 3분 · 객실 2개'},
+    d2:{k:'hy',lab:'오늘 밤 숙소 · 숙소 옮기는 날',t:'하얏트 리젠시 (숙소2)',nt:'브릴리언트 12:00 체크아웃 → 하얏트 15:00 체크인 · 3박'},
+    d3:{k:'hy',lab:'오늘 밤 숙소',t:'하얏트 리젠시 (숙소2)',nt:'2박째'},
+    d4:{k:'hy',lab:'오늘 밤 숙소',t:'하얏트 리젠시 (숙소2)',nt:'3박째 · 내일 11:00 체크아웃'},
+    d5:{k:'hy',lab:'숙소',t:'체크아웃 11:00',nt:'짐 챙겨서 바로 공항으로'}};
+  var ABOUT={
+    '2026-12-13T14:00:00+07:00':['다낭 시내 대표 재래시장. 관광객용 기념품부터 현지인 장보기까지 한 건물에 다 있다.','핑크 성당(다낭 대성당)은 1923년 프랑스 시절 지은 성당. 분홍색 외관 앞이 사진 포인트.'],
+    '2026-12-13T21:00:00+07:00':['2013년 개통한 666m 다리로 몸통 전체가 용 모양. 밤엔 색이 바뀌는 조명이 켜진다.','불은 두 번(9번씩), 물은 세 번 뿜는다. 용 머리 바로 앞은 물에 젖을 수 있다.'],
+    '2026-12-14T08:30:00+07:00':['프랑스 식민지 시절 피서지로 개발된 산 위 테마파크. 정상은 해발 1,487m라 시내보다 훨씬 서늘하다.','세계에서 손꼽히게 긴 케이블카를 타고 올라간다. 골든브릿지는 거대한 두 손이 다리를 받친 모양.','걷는 양이 많으니 부모님은 중간중간 쉬면서. 안개 끼면 아무것도 안 보이니 날씨가 제일 중요.'],
+    '2026-12-14T09:00:00+07:00':['베트남 중부를 다스렸던 참파 왕국의 사암 조각을 모은 박물관. 참 조각 컬렉션으로는 세계에서 손꼽히게 크다.','실내라 비 오는 날 좋고, 동선이 짧아 부모님도 부담 없다.'],
+    '2026-12-15T14:00:00+07:00':['대리석·석회암 봉우리 다섯 개를 음양오행(물·나무·불·쇠·흙)에서 따와 이름 붙였다.','현공 동굴(Huyền Không)은 천장 구멍으로 빛이 들어오는 큰 동굴 법당. 비 오는 날에도 볼 만하다.'],
+    '2026-12-15T16:00:00+07:00':['15–19세기 국제 무역항으로 번성했던 옛 도시. 1999년 유네스코 세계유산.','상징은 일본인이 지었다는 지붕 덮인 다리 내원교(Chùa Cầu). 2만동 지폐 뒷면 그림.','노란 벽 건물과 색색의 등불이 켜지는 해 질 녘이 제일 예쁘다.'],
+    '2026-12-16T15:00:00+07:00':['길이 수 km의 모래사장이 이어지는 다낭 대표 해변.','12월엔 파도가 높은 날이 많아 해변 산책·카페 위주로.']
+  };
+  function mini(k){var p=P[k];return '<span class="mini'+(p.h?' h':'')+'" style="--pc:'+PC[k]+'">'+p.n+'</span>';}
+  function gmaps(q){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);}
+  function gdir(keys){var q=keys.map(function(k){return P[k].q;});var u='https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(q[0])+'&destination='+encodeURIComponent(q[q.length-1]);var w=q.slice(1,-1);if(w.length)u+='&waypoints='+encodeURIComponent(w.join('|'));return u;}
+  function routeHTML(keys){return keys.map(function(k){return '<span>'+mini(k)+' <b>'+SHORT[k]+'</b></span>';}).join('<span class="arr">→</span>');}
+  function trHTML(d,btn){return TR[d].map(function(t,i){return '<div class="trk">'+(t.who?'<span class="who '+t.c+'">'+t.who+'</span>':'')+'<div class="route">'+routeHTML(t.k)+'</div>'+(btn?'<div class="btns"><a class="btn" target="_blank" rel="noopener" href="'+gdir(t.k)+'">구글맵 경로로 열기</a>'+(i===TR[d].length-1?'<a class="btn" href="#where" data-day="'+d+'">지도에서 보기</a>':'')+'</div>':'')+'</div>';}).join('');}
+  var R={};Object.keys(TR).forEach(function(d){R[d]=[];TR[d].forEach(function(t){t.k.forEach(function(k){if(R[d].indexOf(k)<0)R[d].push(k);});});});
+
+  // phrases
+  var PH=[
+    ['기본',[['안녕하세요','Xin chào','씬 짜오'],['감사합니다','Cảm ơn','깜 언'],['죄송해요 / 실례합니다','Xin lỗi','씬 로이'],['괜찮아요, 됐어요','Không cần, cảm ơn','콩 껀, 깜 언']]],
+    ['식당',[['4명이에요','Bốn người','본 응어이'],['메뉴판 주세요','Cho tôi xem thực đơn','쪼 또이 쌤 특 던'],['이거 주세요','Cho tôi cái này','쪼 또이 까이 나이'],['고수 빼주세요','Không cho rau thơm','콩 쪼 자우 텀'],['안 맵게 해주세요','Không cay','콩 까이'],['얼음 빼주세요','Không đá','콩 다'],['맛있어요','Ngon quá','응온 꽈'],['계산할게요','Tính tiền','띤 띠엔']]],
+    ['시장 · 쇼핑',[['얼마예요?','Bao nhiêu tiền?','바오 니에우 띠엔?'],['깎아주세요','Bớt chút đi','벗 쭛 디'],['너무 비싸요','Đắt quá','닷 꽈'],['카드 돼요?','Có nhận thẻ không?','꼬 년 테 콩?']]],
+    ['이동 · 숙소',[['이 주소로 가주세요','Cho tôi đến địa chỉ này','쪼 또이 덴 디아 찌 나이'],['여기서 세워주세요','Dừng ở đây','증 어 더이'],['화장실 어디예요?','Nhà vệ sinh ở đâu?','냐 베 신 어 더우?'],['짐 맡길 수 있나요?','Gửi hành lý được không?','그이 하인 리 드억 콩?']]],
+    ['급할 때',[['도와주세요','Giúp tôi với','줍 또이 버이'],['병원 가주세요','Đưa tôi đến bệnh viện','드어 또이 덴 베인 비엔'],['약국 어디예요?','Nhà thuốc ở đâu?','냐 투옥 어 더우?']]]
+  ];
+  var talk=document.getElementById('talk');
+  PH.forEach(function(g){var h=document.createElement('h3');h.className='phr-h';h.textContent=g[0];talk.appendChild(h);var ul=document.createElement('ul');ul.className='phr';
+    g[1].forEach(function(x){var li=document.createElement('li');li.innerHTML='<button data-ko="'+x[0]+'" data-zh="'+x[1]+'" data-py="'+x[2]+'"><span class="ko">'+x[0]+'</span><span class="zh vi">'+x[1]+'</span><span class="py">'+x[2]+'</span><span class="ex">보여주기</span></button>';ul.appendChild(li);});talk.appendChild(ul);});
+
+  // places
+  var ul=document.getElementById('places');
+  ['apt','spa','han','br','drg','bana','cham','hy','mm','ha','mk'].forEach(function(k){var p=P[k];var li=document.createElement('li');
+    li.innerHTML='<span>'+mini(k)+'</span><div><h4>'+p.ko+'</h4><div class="zh vi">'+p.vi+'</div><div class="ad"><span>주소</span>'+p.addr+'</div><div class="days">'+p.days+'</div>'+
+    '<div class="btns" style="margin-top:10px"><button class="btn" data-show="'+k+'" style="padding:6px 10px;font-size:12px;border-radius:8px">주소 보여주기</button><a class="btn" target="_blank" rel="noopener" href="'+gmaps(p.q)+'" style="padding:6px 10px;font-size:12px;border-radius:8px">구글맵</a></div></div>';ul.appendChild(li);});
+
+  // stay + route boxes + about + mini colors
+  document.querySelectorAll('.sbox[data-stay]').forEach(function(b){var st=STAY[b.dataset.stay],p=P[st.k];
+    b.innerHTML='<div class="lab">'+st.lab+'</div><h5>'+mini(st.k)+' '+st.t+'</h5><div class="ad">'+p.addr+'</div><div class="nt">'+st.nt+'</div><div class="btns"><button class="btn" data-show="'+st.k+'">주소 보여주기</button><a class="btn" target="_blank" rel="noopener" href="'+gmaps(p.q)+'">구글맵</a></div>';});
+  document.querySelectorAll('.rbox[data-route]').forEach(function(b){b.innerHTML='<div class="lab">오늘 루트</div>'+trHTML(b.dataset.route,true);});
+  document.querySelectorAll('.ev .mini').forEach(function(m){var t=m.textContent.trim();Object.keys(P).forEach(function(k){if(P[k].n===t)m.style.setProperty('--pc',PC[k]);});});
+  Object.keys(ABOUT).forEach(function(t){var ev=document.querySelector('.ev[data-t="'+t+'"]');if(!ev)return;var p=ev.querySelector('p');var d=document.createElement('div');d.className='about';d.innerHTML='<b>알고 가기</b><ul>'+ABOUT[t].map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>';p.parentNode.insertBefore(d,p.nextSibling);});
+
+  // map
+  var map=null,markers={},lines={},curDay='all',mapRoute=document.getElementById('mapRoute');
+  function cityBounds(){return L.latLngBounds(['apt','spa','br','drg','hy','mm','mk'].map(function(k){return P[k].ll;}));}
+  function setDay(d){curDay=d;
+    document.querySelectorAll('#chips button').forEach(function(b){var on=b.dataset.d===d;b.classList.toggle('on',on);b.style.background=on&&DAYC[b.dataset.d]?DAYC[b.dataset.d]:'';b.style.borderColor=on&&DAYC[b.dataset.d]?DAYC[b.dataset.d]:'';});
+    mapRoute.innerHTML=d==='all'?'<span>바나힐과 호이안은 지도 밖. 날짜를 누르면 그날 루트만 보인다.</span>':trHTML(d,false)+'<span style="width:100%;font-size:12.5px">숙소: <b>'+STAY[d].t+'</b></span>';
+    if(!map)return;
+    Object.keys(lines).forEach(function(x){var on=(d==='all'||d===x);lines[x].forEach(function(l){l.setStyle({opacity:on?(d==='all'?.6:1):0});});});
+    Object.keys(markers).forEach(function(k){var on=d==='all'||R[d].indexOf(k)>-1;var el=markers[k].getElement();if(el)el.firstChild.classList.toggle('dim',!on);});
+    if(d==='all')map.fitBounds(cityBounds(),{padding:[28,28]});else map.fitBounds(L.latLngBounds((FIT[d]||R[d]).map(function(k){return P[k].ll;})),{padding:[40,40]});}
+  if(window.L){var el=document.getElementById('map');el.innerHTML='';
+    map=L.map(el,{scrollWheelZoom:false});
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:18,attribution:'© Esri · OpenStreetMap'}).addTo(map);
+    Object.keys(TR).forEach(function(d){lines[d]=TR[d].map(function(t,i){return L.polyline(t.k.map(function(k){return P[k].ll;}),{color:DAYC[d],weight:4,dashArray:i?'2 7':'7 6',opacity:.6}).addTo(map);});});
+    Object.keys(P).forEach(function(k){var p=P[k];var icon=L.divIcon({className:'',html:'<div class="pin'+(p.h?' h':'')+'" style="--pc:'+PC[k]+'">'+p.n+'</div>',iconSize:[p.h?30:26,26],iconAnchor:[p.h?15:13,13],popupAnchor:[0,-14]});
+      markers[k]=L.marker(p.ll,{icon:icon,zIndexOffset:p.h?0:100}).addTo(map).bindPopup('<b>'+p.ko+'</b><br><span class="zh">'+p.vi+'</span><br>'+p.addr+'<br><span style="color:#8C8A85">'+p.days+'</span><br><a target="_blank" rel="noopener" href="'+gmaps(p.q)+'">구글맵에서 열기 →</a>');});
+    setDay('all');var fitted=false;
+    window.addEventListener('load',function(){map.invalidateSize();setDay(curDay);});
+    new IntersectionObserver(function(es){if(es[0].isIntersecting){map.invalidateSize();if(!fitted){fitted=true;setDay(curDay);}}}).observe(el);
+  }else{setDay('all');}
+  document.querySelectorAll('#chips button').forEach(function(b){b.addEventListener('click',function(){setDay(b.dataset.d);});});
+  document.addEventListener('click',function(e){var a=e.target.closest('a[data-day]');if(a)setDay(a.dataset.day);});
+  document.querySelectorAll('[data-q]').forEach(function(a){a.href=gmaps(a.dataset.q);a.target='_blank';a.rel='noopener';});
+
+  // overlay
+  var ov=document.getElementById('overlay'),K=document.getElementById('ovK'),B=document.getElementById('ovBig'),S=document.getElementById('ovS');
+  function open(k,big,s){K.textContent=k;B.innerHTML=big;S.textContent=s;ov.classList.add('on');}
+  document.addEventListener('click',function(e){var b=e.target.closest('[data-show]');if(b){var p=P[b.dataset.show];if(p)open('여기로 가주세요 (Cho tôi đến đây)',p.vi+'<small>'+p.addr+'</small>',p.ko);return;}
+    var ph=e.target.closest('.phr button');if(ph)open(ph.dataset.ko,ph.dataset.zh,ph.dataset.py);});
+  document.getElementById('ovClose').addEventListener('click',function(){ov.classList.remove('on');});
+
+  // calc
+  var RATE=0.0505,tw=document.getElementById('twd'),kr=document.getElementById('krw');
+  function n(v){return parseFloat(String(v).replace(/[^0-9.]/g,''))||0;}function f(v){return Math.round(v).toLocaleString('ko-KR');}
+  tw.addEventListener('input',function(){kr.value=f(n(tw.value)*RATE);});kr.addEventListener('input',function(){tw.value=f(n(kr.value)/RATE);});
+
+  // checklist
+  var KEY='dad2612-check',saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){}
+  var boxes=document.querySelectorAll('#checklist input'),prog=document.getElementById('prog');
+  function upd(){var c=0;boxes.forEach(function(b){if(b.checked)c++;});prog.textContent=c+' / '+boxes.length;}
+  boxes.forEach(function(b){b.checked=!!saved[b.dataset.k];b.addEventListener('change',function(){saved[b.dataset.k]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}upd();});});upd();
+
+  // live status
+  var now=new Date();var q=new URLSearchParams(location.search).get('now');if(q)now=new Date(q);
+  var evs=[].slice.call(document.querySelectorAll('.ev[data-t]')),t=evs.map(function(e){return new Date(e.dataset.t);});
+  var st1=document.getElementById('st1'),st2=document.getElementById('st2'),status=document.getElementById('status'),fab=document.getElementById('fab'),fabt=document.getElementById('fabt');
+  function title(e){var h=e.querySelector('h4').cloneNode(true);h.querySelectorAll('.mini,.zh,.tag-now,.who').forEach(function(x){x.remove();});return h.textContent.trim();}
+  var start=new Date('2026-12-13T05:00:00+09:00'),end=new Date('2026-12-17T20:40:00+09:00');
+  if(now<start){var days=Math.ceil((new Date('2026-12-13T00:00:00+09:00')-now)/864e5);st1.textContent=days>0?('출발까지 '+days+'일 남음'):'오늘 출발';st2.textContent='12월 13일 일 · 인천 07:00 출발 · 비엣젯 VJ879';}
+  else if(now>end){st1.textContent='무사히 다녀왔다';st2.textContent='다낭 가족여행 · 2026년 12월 13–17일';status.href='#plan';}
+  else{var i=-1,best=-Infinity;t.forEach(function(x,k){if(x<=now&&x.getTime()>=best){best=x.getTime();i=k;}});if(i<0)i=0;var cur=evs[i],day=cur.closest('.day');
+    var nx=null,nb=Infinity;t.forEach(function(x,k){if(x>now&&x.getTime()<nb&&evs[k].closest('.day')===day){nb=x.getTime();nx=evs[k];}});
+    cur.classList.add('is-now');cur.id='now';var dn=day.querySelector('.meta span').textContent;
+    st1.textContent=dn+' · 지금 '+title(cur);st2.textContent=nx?('다음 '+nx.querySelector('time').childNodes[0].textContent+' '+title(nx)):'오늘 일정 끝';
+    status.href='#now';fab.href='#now';fabt.textContent=dn+' 지금';fab.classList.add('on');
+    var tab=document.querySelector('nav.tabs a[href="#'+day.id+'"]');if(tab){var s=document.createElement('span');s.className='today';tab.appendChild(s);}}
+
+  // tabs
+  var links=[].slice.call(document.querySelectorAll('nav.tabs a')),mp={};links.forEach(function(a){mp[a.getAttribute('href').slice(1)]=a;});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.remove('on');});var a=mp[e.target.id];if(a){a.classList.add('on');var w=a.parentNode;w.scrollTo({left:a.offsetLeft-w.clientWidth/2+a.clientWidth/2,behavior:'smooth'});}}});},{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('main section[id]').forEach(function(s){io.observe(s);});
+  new IntersectionObserver(function(es){if(es[0].isIntersecting){links.forEach(function(x){x.classList.remove('on');});links[0].parentNode.scrollTo({left:0});}},{threshold:.35}).observe(document.getElementById('top'));
+})();
+
+</script>
+</body>
+</html>
