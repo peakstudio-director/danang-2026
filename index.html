@@ -89,6 +89,8 @@ section{padding:44px 0 8px}
 .cr-r.stay .s1{border-color:#F76B15;color:#F76B15}.cr-r.stay .s2{border-color:#0E9F8E;color:#0E9F8E}.cr-r.stay .s3{border-style:dashed;color:var(--ink3);border-color:var(--ink3)}
 .who{display:inline-block;font-size:11px;font-weight:800;color:#fff;background:var(--ink);border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:2px}
 .who.me{background:#5B5BD6}.who.three{background:#3A3A38}.who.all{background:#121211}
+.wl{display:inline-block;margin-left:5px;padding:0 5px;border-radius:4px;background:#FFE8EF;color:#C2255C;font-size:10.5px;font-weight:700;line-height:17px;vertical-align:2px}
+#wish .rows p a{font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:#ddd;text-underline-offset:3px}
 .rbox .trk+.trk{margin-top:12px;padding-top:12px;border-top:1px solid var(--rule)}
 /* real map */
 .chips{display:flex;gap:6px;margin:16px 0 10px;overflow-x:auto;scrollbar-width:none}
@@ -317,6 +319,7 @@ footer p+p{margin-top:6px}
     <a href="#plan">개요</a>
     <a href="#wx">날씨</a>
     <a href="#where">지도·주소</a>
+    <a href="#wish">찜한 곳</a>
     <a href="#d1">1일차</a>
     <a href="#d2">2일차</a>
     <a href="#d3">3일차</a>
@@ -337,10 +340,10 @@ footer p+p{margin-top:6px}
 <section id="plan">
   <div class="sec-h"><span class="no">00</span><h2>한눈에</h2><span class="aside">누르면 그날로 이동</span></div>
   <div class="ov">
-    <a href="#d1" style="--dc:#F76B15"><span class="d">1일차<b>12.13</b></span><span><h3>도착 · 마사지 · 한시장 · 용다리 불쇼</h3><p><i class="hdot"></i>숙소: 브릴리언트 호텔 (한강변, 한시장 옆)</p></span><span class="chev">›</span></a>
+    <a href="#d1" style="--dc:#F76B15"><span class="d">1일차<b>12.13</b></span><span><h3>도착 · 마사지 · 한시장 · 카페 · 티엔킴 · 용다리</h3><p><i class="hdot"></i>숙소: 브릴리언트 호텔 (한강변, 한시장 옆)</p></span><span class="chev">›</span></a>
     <a href="#d2" style="--dc:#0E9F8E"><span class="d">2일차<b>12.14</b></span><span><h3>바나힐 · 미케비치 쪽 마사지 · 하얏트로 이동</h3><p><i class="hdot"></i>비·안개면 박물관 · 해변 카페로 · 숙소: 하얏트</p></span><span class="chev">›</span></a>
     <a href="#d3" style="--dc:#E5484D"><span class="d">3일차<b>12.15</b></span><span><h3>차량 10시간 · (오행산) · 호이안 마사지 · 호이안 야경</h3><p><i class="hdot"></i>숙소: 하얏트 리젠시</p></span><span class="chev">›</span></a>
-    <a href="#d4" style="--dc:#5B5BD6"><span class="d">4일차<b>12.16</b></span><span><h3>날씨 보고 고르는 날</h3><p><i class="hdot"></i>바나힐 다시 시도 또는 리조트 · 미케비치 · 숙소: 하얏트</p></span><span class="chev">›</span></a>
+    <a href="#d4" style="--dc:#5B5BD6"><span class="d">4일차<b>12.16</b></span><span><h3>날씨 보고 · 롯데마트 · 안토이 하이산</h3><p><i class="hdot"></i>바나힐 다시 시도 또는 스테이크 · 롯데마트 · 숙소: 하얏트</p></span><span class="chev">›</span></a>
     <a href="#d5" style="--dc:#D6409F"><span class="d">5일차<b>12.17</b></span><span><h3>해변 산책 · 귀국</h3><p><i class="hdot"></i>11시 체크아웃 · 14:15 비행기</p></span><span class="chev">›</span></a>
   </div>
 </section>
@@ -378,11 +381,22 @@ footer p+p{margin-top:6px}
   <p class="note">주소는 그대로 그랩·택시 기사님께 보여주면 된다. '주소 보여주기'를 누르면 크게 뜬다.</p>
 </section>
 
+<section id="wish">
+  <div class="sec-h"><span class="no">2+</span><h2>찜한 곳 42개 배치</h2><span class="aside">누르면 구글맵</span></div>
+  <ul class="rows">
+    <li><b>1일차<br>시내</b><p>호텔·한시장에서 걸어서 갈 수 있는 곳.<br><a href="#" data-q="DaNang The Hill Spa 51 Nguyễn Thái Học">더힐스파</a> · <a href="#" data-q="Nhà hàng Làn Gió 169 Trần Phú">란조</a> · <a href="#" data-q="Ăn Thôi 114 Bạch Đằng">안토이</a> · <a href="#" data-q="Chợ Hàn Đà Nẵng">한시장</a> · <a href="#" data-q="L STORE 02 Nguyễn Thái Học">엘스토어</a> · <a href="#" data-q="Nhà thuốc Paran Pharmacy">파란 약국</a> · <a href="#" data-q="Pharmacity 37 Thái Phiên">파머시티</a> · <a href="#" data-q="Cộng Cà Phê 98 Bạch Đằng">콩카페</a> · <a href="#" data-q="Út Tịch Café 100 Bạch Đằng">웃티크</a> · <a href="#" data-q="CAFE GREEN 54 Nguyễn Thái Học">카페그린</a> · <a href="#" data-q="A-kopi Coffee 83 Trần Phú">에이코피</a> · <a href="#" data-q="Nhà hàng Thiên Kim 166 Bạch Đằng">티엔킴</a> · <a href="#" data-q="Bếp Hên 47 Lê Hồng Phong">벱헨</a> · <a href="#" data-q="Nhà Gỗ Việt 49 Nguyễn Thái Học">냐고비엣</a> · <a href="#" data-q="Pizza 4P's Hoàng Văn Thụ">피자 포피스</a> · <a href="#" data-q="Brilliant Hotel Danang">브릴리언트 호텔</a></p></li>
+    <li><b>2일차<br>아침·미케비치</b><p><a href="#" data-q="Phở Bắc Hải 30 Trần Quốc Toản">포박하이</a> · <a href="#" data-q="Sun World Ba Na Hills">바나힐</a> · <a href="#" data-q="Herbal Spa Da Nang Branch 1">허벌스파</a> · <a href="#" data-q="Bếp Cuốn Đà Nẵng">벱꾸온</a> · <a href="#" data-q="Cơm Bưng Nước Rót 29 Mỹ Khê 6">껌붕느억롯</a> · <a href="#" data-q="Mộc quán Seafood Đà Nẵng">목꽌 해산물</a> · <a href="#" data-q="Bãi biển Mỹ Khê">미케비치</a> · <a href="#" data-q="Herbal Pizza & Steak An Thượng">허벌 피자 앤 스테이크</a> · <a href="#" data-q="Adobo Mexican Grill An Thượng">아도보</a> · <a href="#" data-q="Hyatt Regency Danang Resort and Spa">하얏트</a></p></li>
+    <li><b>3일차<br>오행산·호이안</b><p><a href="#" data-q="Marble Mountains Da Nang">오행산</a> · <a href="#" data-q="Cơm Gà Bà Buội Hội An">바바오이 치킨라이스</a> · <a href="#" data-q="Madam Khánh Bánh Mì Queen">마담칸</a> · <a href="#" data-q="uruan Herbal Salon">우루안</a> · <a href="#" data-q="White Orchid Spa 52B Mạc Đĩnh Chi">화이트 오키드 스파</a> · <a href="#" data-q="Hoi An Ancient Town">올드타운</a> · <a href="#" data-q="Bánh Mì Phượng Hội An">반미프엉</a> · <a href="#" data-q="92 station restaurant cafe Hội An">92 스테이션</a> · <a href="#" data-q="The Son Bistro Hội An">더선 비스트로</a></p></li>
+    <li><b>4일차<br>남쪽·해변</b><p><a href="#" data-q="Babylon Steak Garden 2">바빌론 스테이크 2호점</a> · <a href="#" data-q="Lotte Mart Đà Nẵng">롯데마트</a> · <a href="#" data-q="star pharmacy Nại Nam 7">스타 약국</a> · <a href="#" data-q="Ăn Thôi Hải Sản 290 Võ Nguyên Giáp">안토이 하이산</a></p></li>
+    <li><b>뺀 곳</b><p><a href="#" data-q="GOYOSPA 56 Nguyễn Thái Học">고요스파</a>: 더힐스파와 같은 거리에 있고 1일차 마사지는 이미 더힐스파 픽업으로 잡혀 있어서 대안으로만. <a href="#" data-q="Bánh mì Cô Tiên Trần Phú">반미코티엔</a>: 1일차 한시장 근처에서 간식으로 (08:00–20:00). 다낭 공항은 1·5일차 그대로.</p></li>
+  </ul>
+</section>
+
 <!-- 1일차 -->
 <section id="d1" class="day" style="--dc:#F76B15">
   <div class="day-h">
     <div class="meta"><span class="dn">1일차</span><span>12월 13일 일요일</span></div>
-    <h2>도착 · 마사지 · 한시장 · 용다리 불쇼</h2>
+    <h2>도착 · 마사지 · 한시장 · 카페 · 용다리 불쇼</h2>
     <div class="sbox" data-stay="d1"></div>
     <div class="rbox" data-route="d1"></div>
     <div class="rule"></div>
@@ -410,13 +424,18 @@ footer p+p{margin-top:6px}
       <h4>점심 · 베트남 식당<span class="tag-now">지금</span></h4>
       <p>둘 중 하나. 둘 다 스파·한시장에서 걸어서 3분 안. 반쎄오, 분짜, 모닝글로리, 볶음밥을 여러 개 시켜서 나눠 먹기.</p>
       <ul class="opts">
-        <li><span class="mini" style="--pc:#F76B15">밥</span><div><b>란조</b> <span class="zh vi">Nhà hàng Làn Gió</span><br>핑크 성당 바로 맞은편, 실내가 쾌적해서 부모님 모시기 좋다. 구글 지도에서 미리 예약 가능(4시간 전까지)이라 기다릴 필요 없음. 10:30–22:30.<br><span class="vi">169 Trần Phú, Hải Châu</span> · <a href="#" data-q="Nhà hàng Làn Gió 169 Trần Phú Đà Nẵng">구글맵·예약</a></div></li>
-        <li><span class="mini" style="--pc:#F76B15">밥</span><div><b>안토이</b> <span class="zh vi">Ăn Thôi</span><br>미쉐린 빕구르망 3년 연속. 예약이 안 되고 줄이 길다(점심때 1시간 넘게 기다렸다는 후기도). 한시장 바로 앞. 10:30–21:30.<br><span class="vi">114 Bạch Đằng, Hải Châu</span> · <a href="#" data-q="Ăn Thôi 114 Bạch Đằng Đà Nẵng">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#F76B15">밥</span><div><b>란조<span class="wl">찜</span></b> <span class="zh vi">Nhà hàng Làn Gió</span><br>핑크 성당 바로 맞은편, 실내가 쾌적해서 부모님 모시기 좋다. 구글 지도에서 미리 예약 가능(4시간 전까지)이라 기다릴 필요 없음. 10:30–22:30.<br><span class="vi">169 Trần Phú, Hải Châu</span> · <a href="#" data-q="Nhà hàng Làn Gió 169 Trần Phú Đà Nẵng">구글맵·예약</a></div></li>
+        <li><span class="mini" style="--pc:#F76B15">밥</span><div><b>안토이<span class="wl">찜</span></b> <span class="zh vi">Ăn Thôi</span><br>미쉐린 빕구르망 3년 연속. 예약이 안 되고 줄이 길다(점심때 1시간 넘게 기다렸다는 후기도). 한시장 바로 앞. 10:30–21:30.<br><span class="vi">114 Bạch Đằng, Hải Châu</span> · <a href="#" data-q="Ăn Thôi 114 Bạch Đằng Đà Nẵng">구글맵</a></div></li>
       </ul>
-      <p style="margin-top:8px">부모님 모시고 가는 날이라 <strong>란조 예약</strong>을 추천. 안토이는 4일차 저녁 같은 때 '안토이 하이산(미케비치 해산물점)'으로도 갈 수 있다.</p></div></li>
+      <p style="margin-top:8px">부모님 모시고 가는 날이라 <strong>란조 예약</strong>을 추천. 해산물점 '안토이 하이산'은 4일차 마지막 저녁에 넣었다.</p></div></li>
     <li class="ev key" data-t="2026-12-13T14:00:00+07:00"><time>14:00</time><div>
       <h4><span class="mini">3</span>한시장 · 핑크 성당<span class="tag-now">지금</span></h4>
-      <p>스파에서 걸어서 1분. 1층은 건망고·커피·기념품, 2층은 옷·라탄백. 값은 부르는 대로 주지 말고 흥정.</p>
+      <p>스파에서 걸어서 1분. 1층은 건망고·커피·기념품, 2층은 옷·라탄백. 값은 부르는 대로 주지 말고 흥정. 근처에 찜해둔 가게·약국도 같이 들르기.</p>
+      <ul class="opts">
+        <li><span class="mini" style="--pc:#F76B15">쇼핑</span><div><b>엘스토어<span class="wl">찜</span></b> <span class="zh vi">L STORE</span><br>기념품·간식 가게. 한시장 바로 옆이라 값 비교하기 좋다. 08:30–21:00.<br><span class="vi">02 Nguyễn Thái Học, Hải Châu</span> · <a href="#" data-q="L STORE 02 Nguyễn Thái Học Đà Nẵng">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#F76B15">약</span><div><b>파란 약국<span class="wl">찜</span></b> <span class="zh vi">Nhà thuốc Paran Pharmacy</span><br>한시장에서 걸어서 3분. 07:00–23:00.<br><span class="vi">07 Trần Quốc Toản, Hải Châu</span> · <a href="#" data-q="Nhà thuốc Paran Pharmacy 07 Trần Quốc Toản">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#F76B15">약</span><div><b>파머시티<span class="wl">찜</span></b> <span class="zh vi">Pharmacity</span><br>베트남 체인 약국. 06:00–23:30.<br><span class="vi">37 Thái Phiên, Hải Châu</span> · <a href="#" data-q="Pharmacity 37 Thái Phiên Đà Nẵng">구글맵</a></div></li>
+      </ul>
       <div class="info"><span>06:00–19:00</span><span>무료</span><span>성당은 한시장 건너편 걸어서 3분</span></div>
       <div class="addr"><span>주소</span>Chợ Hàn, 119 Trần Phú, Hải Châu</div>
       <div class="act"><button class="btn" data-show="han">주소 보여주기</button><a class="btn" data-q="Chợ Hàn Đà Nẵng">구글맵</a></div></div></li>
@@ -425,9 +444,27 @@ footer p+p{margin-top:6px}
       <p>스파에서 짐 찾아서 이동. 걸어서 3분 거리지만 캐리어 있으면 스파에 숙소까지 드랍 부탁하기. 저녁 전까지 푹 쉬기.</p>
       <div class="addr"><span>주소</span>162 Bạch Đằng, Hải Châu, Đà Nẵng</div>
       <div class="act"><button class="btn" data-show="br">주소 보여주기</button><a class="btn" data-q="Brilliant Hotel Danang">구글맵</a></div></div></li>
+    <li class="ev" data-t="2026-12-13T17:00:00+07:00"><time>17:00</time><div>
+      <h4>카페 한 곳 · 쉬어가기<span class="tag-now">지금</span></h4>
+      <p>다 호텔에서 걸어서 5분 안. 콩카페는 코코넛 커피, 카페그린은 망고빙수.</p>
+      <ul class="opts">
+        <li><span class="mini" style="--pc:#F76B15">카페</span><div><b>콩카페<span class="wl">찜</span></b> <span class="zh vi">Cộng Cà Phê</span><br>한강변 지점. 07:00–23:30.<br><span class="vi">98-96 Bạch Đằng, Hải Châu</span> · <a href="#" data-q="Cộng Cà Phê 98 Bạch Đằng Đà Nẵng">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#F76B15">카페</span><div><b>웃티크<span class="wl">찜</span></b> <span class="zh vi">Út Tịch Café</span><br>콩카페 바로 옆. 06:30–22:30.<br><span class="vi">100-102 Bạch Đằng, Hải Châu</span> · <a href="#" data-q="Út Tịch Café 100 Bạch Đằng Đà Nẵng">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#F76B15">카페</span><div><b>카페그린 · 망고빙수<span class="wl">찜</span></b> <span class="zh vi">CAFE GREEN</span><br>더힐스파 옆 골목. 09:00–21:00.<br><span class="vi">54 Nguyễn Thái Học, Hải Châu</span> · <a href="#" data-q="CAFE GREEN 54 Nguyễn Thái Học Đà Nẵng">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#F76B15">카페</span><div><b>에이코피<span class="wl">찜</span></b> <span class="zh vi">A-kopi Coffee</span><br>한시장 맞은편 건물 3층. 08:00–22:30.<br><span class="vi">Tầng 3, 83 Trần Phú, Hải Châu</span> · <a href="#" data-q="A-kopi Coffee 83 Trần Phú Đà Nẵng">구글맵</a></div></li>
+      </ul></div></li>
     <li class="ev key" data-t="2026-12-13T18:30:00+07:00"><time>18:30</time><div>
-      <h4>저녁 · 한강변 산책<span class="tag-now">지금</span></h4>
-      <p>호텔이 한강 바로 앞이라 강변 따라 걷기 좋다. 다리마다 조명이 켜진다.</p></div></li>
+      <h4><span class="mini" style="--pc:#F76B15">밥</span>저녁 · 티엔킴 → 한강변 산책<span class="tag-now">지금</span></h4>
+      <p>호텔 바로 옆 건물(166번지)이라 이동이 없다. 먹고 강변 따라 걷기. 다리마다 조명이 켜진다.</p>
+      <div class="info"><span>10:00–21:30</span></div>
+      <div class="addr"><span>주소</span>Nhà hàng Thiên Kim, 166 Bạch Đằng, Hải Châu</div>
+      <div class="act"><button class="btn" data-show="tk">주소 보여주기</button><a class="btn" data-q="Nhà hàng Thiên Kim 166 Bạch Đằng Đà Nẵng">구글맵</a></div>
+      <ul class="opts">
+        <li><span class="mini" style="--pc:#F76B15">밥</span><div><b>벱헨<span class="wl">찜</span></b> <span class="zh vi">Bếp Hên</span><br>호텔에서 그랩 5분. 15:00–17:00 쉬는 시간, 저녁은 17:00–21:00.<br><span class="vi">47 Lê Hồng Phong, Hải Châu</span> · <a href="#" data-q="Bếp Hên 47 Lê Hồng Phong Đà Nẵng">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#F76B15">밥</span><div><b>냐고비엣<span class="wl">찜</span></b> <span class="zh vi">Nhà Gỗ Việt</span><br>더힐스파 맞은편. 09:00–21:00.<br><span class="vi">49 Nguyễn Thái Học, Hải Châu</span> · <a href="#" data-q="Nhà hàng Nhà Gỗ Việt 49 Nguyễn Thái Học">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#F76B15">밥</span><div><b>피자 포피스<span class="wl">찜</span></b> <span class="zh vi">Pizza 4P's Hoàng Văn Thụ</span><br>베트남 음식이 물리면. 그랩 5분, 23:00까지.<br><span class="vi">8 Hoàng Văn Thụ, Hải Châu</span> · <a href="#" data-q="Pizza 4P's Hoàng Văn Thụ Đà Nẵng">구글맵</a></div></li>
+      </ul></div></li>
+
     <li class="ev key" data-t="2026-12-13T21:00:00+07:00"><time>21:00</time><div>
       <h4><span class="mini">4</span>용다리 불쇼 (선택)<span class="tag-now">지금</span></h4>
       <p>금·토·일 밤 9시에만. 용 머리에서 불을 뿜고 물을 뿜는 15분짜리 쇼. 일요일이라 딱 맞는다. 새벽부터 움직인 날이라 부모님 컨디션 봐서.</p>
@@ -449,7 +486,7 @@ footer p+p{margin-top:6px}
   <ol class="tl">
     <li class="ev" data-t="2026-12-14T07:00:00+07:00"><time>07:00</time><div>
       <h4><span class="who a">A 맑으면</span>조식 · 체크아웃<span class="tag-now">지금</span></h4>
-      <p>짐은 대절 차량 트렁크에 싣고 출발.</p></div></li>
+      <p>짐은 대절 차량 트렁크에 싣고 출발. 호텔 조식 대신 쌀국수를 먹고 싶으면 포박하이(06:00부터, 걸어서 5분).</p></div></li>
     <li class="leg"><span></span><div class="lg">브릴리언트 → 바나힐 케이블카 역 <span class="dur">차로 45–60분</span></div></li>
     <li class="ev key" data-t="2026-12-14T08:30:00+07:00"><time>08:30</time><div>
       <h4><span class="who a">A 맑으면</span><span class="mini">5</span>바나힐<span class="tag-now">지금</span></h4>
@@ -461,16 +498,27 @@ footer p+p{margin-top:6px}
       <h4><span class="who a">A 맑으면</span>정상에서 점심 뷔페 → 하산<span class="tag-now">지금</span></h4>
       <p>뷔페 포함권이면 따로 살 필요 없음. 13시 반쯤 케이블카로 내려와서 미케비치 쪽 마사지로.</p></div></li>
     <li class="leg"><span></span><div class="lg">바나힐 → 허벌스파 (미케비치 쪽) <span class="dur">차로 1시간 정도</span></div></li>
+    <li class="ev" data-t="2026-12-14T08:00:00+07:00"><time>08:00</time><div>
+      <h4><span class="who b">B 비 오면</span><span class="mini" style="--pc:#0E9F8E">밥</span>아침 · 포박하이 쌀국수<span class="tag-now">지금</span></h4>
+      <p>호텔에서 걸어서 5분. 아침부터 여는 쌀국수집이라 오후 3시면 닫는다.</p>
+      <div class="info"><span>06:00–15:00</span></div>
+      <div class="addr"><span>주소</span>Phở Bắc Hải, 30 Trần Quốc Toản, Hải Châu</div>
+      <div class="act"><button class="btn" data-show="pho">주소 보여주기</button><a class="btn" data-q="Phở Bắc Hải 30 Trần Quốc Toản Đà Nẵng">구글맵</a></div></div></li>
     <li class="ev" data-t="2026-12-14T09:00:00+07:00"><time>09:00</time><div>
-      <h4><span class="who b">B 비 오면</span>느긋하게 조식 · 참 조각 박물관<span class="tag-now">지금</span></h4>
+      <h4><span class="who b">B 비 오면</span>참 조각 박물관<span class="tag-now">지금</span></h4>
       <p>호텔에서 그랩 5분. 고대 참파 왕국 사암 조각 모음, 1–2시간이면 충분하다.</p>
       <div class="info"><span>07:30–17:00</span><span>6만동</span></div>
       <div class="addr"><span>주소</span>Bảo tàng Điêu khắc Chăm, 2 Bạch Đằng, Hải Châu</div>
       <div class="act"><button class="btn" data-show="cham">주소 보여주기</button><a class="btn" data-q="Museum of Cham Sculpture Da Nang">구글맵</a></div></div></li>
     <li class="ev" data-t="2026-12-14T11:30:00+07:00"><time>11:30</time><div>
-      <h4><span class="who b">B 비 오면</span>체크아웃 · 점심 → 미케비치 카페<span class="tag-now">지금</span></h4>
-      <p>12시 체크아웃. 점심 먹고 미케비치 쪽 해변 카페에서 바다 보며 쉬다가 3시에 마사지.</p>
-      <div class="act"><a class="btn" data-q="Bãi biển Mỹ Khê">구글맵</a></div></div></li>
+      <h4><span class="who b">B 비 오면</span>체크아웃 · 점심 벱꾸온 → 미케비치<span class="tag-now">지금</span></h4>
+      <p>12시 체크아웃. 미케비치 쪽으로 옮겨서 점심 먹고 해변 카페에서 쉬다가 3시에 마사지. 세 곳 다 허벌스파에서 차로 5분 안.</p>
+      <ul class="opts">
+        <li><span class="mini" style="--pc:#0E9F8E">밥</span><div><b>벱꾸온<span class="wl">찜</span></b> <span class="zh vi">Bếp Cuốn Đà Nẵng</span><br>구글 리뷰 1.9만 개에 평점 4.9. 10:30–21:00.<br><span class="vi">31-33 Trần Bạch Đằng, An Hải</span> · <a href="#" data-q="Bếp Cuốn Đà Nẵng 31 Trần Bạch Đằng">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#0E9F8E">밥</span><div><b>껌붕느억롯<span class="wl">찜</span></b> <span class="zh vi">Cơm Bưng Nước Rót</span><br>베트남 가정식. 09:30–22:00.<br><span class="vi">29 Mỹ Khê 6, An Hải</span> · <a href="#" data-q="Cơm Bưng Nước Rót 29 Mỹ Khê 6 Đà Nẵng">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#0E9F8E">밥</span><div><b>목꽌 해산물<span class="wl">찜</span></b> <span class="zh vi">Mộc quán Seafood</span><br>해산물. 10:30–22:30.<br><span class="vi">26 Tô Hiến Thành, An Hải</span> · <a href="#" data-q="Mộc quán Seafood 26 Tô Hiến Thành Đà Nẵng">구글맵</a></div></li>
+      </ul>
+      <div class="act"><button class="btn" data-show="bcu">벱꾸온 주소 보여주기</button><a class="btn" data-q="Bãi biển Mỹ Khê">미케비치 구글맵</a></div></div></li>
     <li class="ev key" data-t="2026-12-14T15:00:00+07:00"><time>15:00</time><div>
       <h4><span class="mini" style="--pc:#0E9F8E">스파</span>허벌스파 다낭 1호점 · 마사지<span class="tag-now">지금</span></h4>
       <p>미케비치에서 걸어서 5–7분, 안트엉 거리. 개인 사물함·샤워 있음. 4명이 같이 받을 방은 예약할 때 미리 말하기. 픽업이나 드랍 한쪽은 해준다는 후기가 있으니 예약할 때 문의.</p>
@@ -480,9 +528,16 @@ footer p+p{margin-top:6px}
     <li class="leg"><span></span><div class="lg">허벌스파 → 하얏트 리젠시 <span class="dur">차로 10분 정도</span></div></li>
     <li class="ev key" data-t="2026-12-14T16:45:00+07:00"><time>16:45</time><div>
       <h4><span class="mini h">숙2</span>하얏트 리젠시 체크인<span class="tag-now">지금</span></h4>
-      <p>여기서 3박. 저녁은 리조트 안에서 편하게.</p>
+      <p>여기서 3박. 바나힐까지 다녀온 날이면 저녁은 리조트 안에서 편하게.</p>
       <div class="addr"><span>주소</span>5 Trường Sa, Ngũ Hành Sơn, Đà Nẵng</div>
       <div class="act"><button class="btn" data-show="hy">주소 보여주기</button><a class="btn" data-q="Hyatt Regency Danang Resort and Spa">구글맵</a></div></div></li>
+    <li class="ev" data-t="2026-12-14T18:30:00+07:00"><time>18:30</time><div>
+      <h4>저녁 · 나가서 먹는다면 (선택)<span class="tag-now">지금</span></h4>
+      <p>하얏트에서 그랩 10분, 허벌스파 있는 안트엉 거리.</p>
+      <ul class="opts">
+        <li><span class="mini" style="--pc:#0E9F8E">밥</span><div><b>허벌 피자 앤 스테이크<span class="wl">찜</span></b> <span class="zh vi">Herbal Pizza & Steak</span><br>허벌스파에서 걸어서 3분. 11:00–22:45.<br><span class="vi">10 An Thượng 29, Ngũ Hành Sơn</span> · <a href="#" data-q="Herbal Pizza & Steak 10 An Thượng 29">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#0E9F8E">밥</span><div><b>아도보 멕시칸 그릴<span class="wl">찜</span></b> <span class="zh vi">Adobo Mexican Grill</span><br>11:00–23:00.<br><span class="vi">23 An Thượng 2, Ngũ Hành Sơn</span> · <a href="#" data-q="Adobo Mexican Grill 23 An Thượng 2 Đà Nẵng">구글맵</a></div></li>
+      </ul></div></li>
   </ol>
 </section>
 
@@ -490,7 +545,7 @@ footer p+p{margin-top:6px}
 <section id="d3" class="day" style="--dc:#E5484D">
   <div class="day-h">
     <div class="meta"><span class="dn">3일차</span><span>12월 15일 화요일</span></div>
-    <h2>차량 10시간 · 호이안 마사지 · 호이안 야경</h2>
+    <h2>차량 10시간 · 오행산 · 호이안 마사지 · 야경</h2>
     <div class="sbox" data-stay="d3"></div>
     <div class="rbox" data-route="d3"></div>
     <div class="rule"></div>
@@ -508,20 +563,31 @@ footer p+p{margin-top:6px}
       <div class="act"><button class="btn" data-show="mm">주소 보여주기</button><a class="btn" data-q="Marble Mountains Da Nang">구글맵</a></div></div></li>
     <li class="leg"><span></span><div class="lg">오행산 → 호이안 <span class="dur">차로 25–30분</span></div></li>
     <li class="ev key" data-t="2026-12-15T12:15:00+07:00"><time>12:15</time><div>
-      <h4><span class="mini" style="--pc:#E5484D">밥</span>점심 · 안토이 호이안점<span class="tag-now">지금</span></h4>
-      <p>1일차에 란조를 갔다면 여기서 안토이를. 올드타운 강 건너편(안호이)이라 오후 동선과도 맞는다. 다른 식당으로 바꿔도 된다.</p>
-      <div class="info"><span>09:00–22:00</span></div>
-      <div class="addr"><span>주소</span>40 Nguyễn Phúc Tần, An Hội, Hội An</div>
-      <div class="act"><button class="btn" data-show="ath">주소 보여주기</button><a class="btn" data-q="Ăn Thôi Hội An 40 Nguyễn Phúc Tần">구글맵</a></div></div></li>
+      <h4><span class="mini" style="--pc:#E5484D">밥</span>점심 · 바바오이 치킨라이스<span class="tag-now">지금</span></h4>
+      <p>호이안식 닭고기 덮밥(껌가) 집. 점심 장사가 14시에 끝나니 12시대에 가기. 구글 평점은 3.8로 갈리는 편이라, 별로면 아래로.</p>
+      <div class="info"><span>10:00–14:00 · 16:30–20:00</span></div>
+      <div class="addr"><span>주소</span>Cơm Gà Bà Buội, 22 Phan Châu Trinh, Hội An</div>
+      <div class="act"><button class="btn" data-show="bab">주소 보여주기</button><a class="btn" data-q="Cơm Gà Bà Buội 22 Phan Châu Trinh Hội An">구글맵</a></div>
+      <ul class="opts">
+        <li><span class="mini" style="--pc:#E5484D">밥</span><div><b>마담칸 반미<span class="wl">찜</span></b> <span class="zh vi">Madam Khánh - The Bánh Mì Queen</span><br>가볍게 반미로. 06:30–19:00.<br><span class="vi">115 Trần Cao Vân, Hội An</span> · <a href="#" data-q="Madam Khánh Bánh Mì Queen 115 Trần Cao Vân">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#E5484D">밥</span><div><b>더선 비스트로<span class="wl">찜</span></b> <span class="zh vi">The Son Bistro</span><br>앉아서 제대로 먹기. 08:00–23:00.<br><span class="vi">98 Lê Lợi, Hội An</span> · <a href="#" data-q="The Son Bistro 98 Lê Lợi Hội An">구글맵</a></div></li>
+      </ul></div></li>
     <li class="ev key" data-t="2026-12-15T14:00:00+07:00"><time>14:00</time><div>
-      <h4><span class="mini" style="--pc:#E5484D">스파</span>우루안 허벌 살롱 · 마사지<span class="tag-now">지금</span></h4>
-      <p>호이안 올드타운에서 북쪽으로 3km 정도, 차로 10분. 허브 향 좋은 작은 살롱이라 4명 동시에 받으려면 꼭 미리 예약.</p>
+      <h4><span class="mini" style="--pc:#E5484D">스파</span>우루안 허벌 살롱<span class="wl">찜</span> · 마사지<span class="tag-now">지금</span></h4>
+      <p>호이안 올드타운에서 북쪽으로 3km 정도, 차로 10분. 허브 향 좋은 작은 살롱이라 4명 동시에 받으려면 꼭 미리 예약. 자리가 없으면 같이 찜해둔 화이트 오키드 스파로.</p>
+      <ul class="opts">
+        <li><span class="mini" style="--pc:#E5484D">스파</span><div><b>화이트 오키드 스파<span class="wl">찜</span></b> <span class="zh vi">White Orchid Spa 52B</span><br>우루안 대안. 올드타운에서 차로 5분. 22:30까지.<br><span class="vi">52B Mạc Đĩnh Chi, Hội An Tây</span> · <a href="#" data-q="White Orchid Spa 52B Mạc Đĩnh Chi Hội An">구글맵</a></div></li>
+      </ul>
       <div class="info"><span>10:00–19:00</span><span>목요일 휴무 (이날은 화요일이라 OK)</span><span>+84 936 823 831</span></div>
       <div class="addr"><span>주소</span>32-34 Bầu Ốc Hạ 2, Hội An Tây</div>
       <div class="act"><button class="btn" data-show="uru">주소 보여주기</button><a class="btn" data-q="uruan Herbal Salon Hội An">구글맵</a><a class="btn" href="https://jp.uruanspa.com/" target="_blank" rel="noopener">홈페이지</a><a class="btn" href="tel:+84936823831">전화</a></div></div></li>
     <li class="ev key" data-t="2026-12-15T16:00:00+07:00"><time>16:00</time><div>
       <h4><span class="mini">7</span>호이안 올드타운<span class="tag-now">지금</span></h4>
-      <p>올드타운은 차가 못 들어가서 입구에서 내린다. 16:15 전통 공연, 16:30 다도 체험을 입장권으로 볼 수 있다. 17시 15분쯤 해가 지면 등불이 켜진다.</p>
+      <p>올드타운은 차가 못 들어가서 입구에서 내린다. 16:15 전통 공연, 16:30 다도 체험을 입장권으로 볼 수 있다. 17시 15분쯤 해가 지면 등불이 켜진다. 걷다가 간식은 찜해둔 반미집·카페에서.</p>
+      <ul class="opts">
+        <li><span class="mini" style="--pc:#E5484D">간식</span><div><b>반미프엉<span class="wl">찜</span></b> <span class="zh vi">Bánh Mì Phượng</span><br>호이안 대표 반미집. 06:30–21:00.<br><span class="vi">2b Phan Châu Trinh, Hội An</span> · <a href="#" data-q="Bánh Mì Phượng 2b Phan Châu Trinh Hội An">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#E5484D">카페</span><div><b>92 스테이션<span class="wl">찜</span></b> <span class="zh vi">92 station restaurant & cafe</span><br>올드타운 안 카페. 19:00 전후 마감.<br><span class="vi">92 Trần Phú, Hội An</span> · <a href="#" data-q="92 station restaurant cafe Trần Phú Hội An">구글맵</a></div></li>
+      </ul>
       <div class="info"><span>입장권 12만동 (5곳) · 8만동 (3곳)</span><span>보행자 전용 09:00–21:00</span></div>
       <div class="addr"><span>주소</span>Phố cổ Hội An · Chùa Cầu (내원교)</div>
       <div class="act"><button class="btn" data-show="ha">주소 보여주기</button><a class="btn" data-q="Japanese Covered Bridge Hoi An">구글맵</a></div></div></li>
@@ -530,8 +596,11 @@ footer p+p{margin-top:6px}
       <p>강에 작은 등불 띄우는 나룻배. 1척에 1–3명이라 4명이면 2척이나 큰 배로 흥정.</p>
       <div class="info"><span>16:00–21:30</span><span>1척 17만동 정도</span></div></div></li>
     <li class="ev" data-t="2026-12-15T18:30:00+07:00"><time>18:30</time><div>
-      <h4>호이안에서 저녁 → 하얏트 복귀<span class="tag-now">지금</span></h4>
-      <p>강변 식당에서 저녁. 19시 반쯤 출발하면 20시에 하얏트 도착, 차량 10시간 안에 끝난다.</p></div></li>
+      <h4><span class="mini" style="--pc:#E5484D">밥</span>저녁 · 더선 비스트로 → 하얏트 복귀<span class="tag-now">지금</span></h4>
+      <p>올드타운 안이라 소원배 내려서 걸어간다. 19시 반쯤 출발하면 20시에 하얏트 도착, 차량 10시간 안에 끝난다.</p>
+      <div class="info"><span>08:00–23:00</span></div>
+      <div class="addr"><span>주소</span>The Son Bistro, 98 Lê Lợi, Hội An</div>
+      <div class="act"><button class="btn" data-show="son">주소 보여주기</button><a class="btn" data-q="The Son Bistro 98 Lê Lợi Hội An">구글맵</a></div></div></li>
   </ol>
 </section>
 
@@ -539,19 +608,34 @@ footer p+p{margin-top:6px}
 <section id="d4" class="day" style="--dc:#5B5BD6">
   <div class="day-h">
     <div class="meta"><span class="dn">4일차</span><span>12월 16일 수요일</span></div>
-    <h2>날씨 보고 고르는 날</h2>
+    <h2>날씨 보고 고르는 날 · 롯데마트 · 마지막 저녁</h2>
     <div class="sbox" data-stay="d4"></div>
     <div class="rbox" data-route="d4"></div>
     <div class="rule"></div>
   </div>
-  <div class="decide"><b>세 가지 중 하나</b> ① 2일차에 바나힐 못 갔고 날씨 괜찮으면 바나힐 ② 3일차에 호이안 못 갔으면 호이안 저녁 ③ 비 오면 리조트 + 미케비치.</div>
+  <div class="decide"><b>날씨 보고</b> ① 2일차에 바나힐 못 갔고 날씨 괜찮으면 바나힐 ② 3일차에 호이안 못 갔으면 호이안 저녁 ③ 비 오면 (예보상 이쪽 가능성 큼) 스테이크 점심 → 롯데마트 장보기 → 리조트. 어느 쪽이든 저녁은 안토이 하이산.</div>
   <ol class="tl">
     <li class="ev" data-t="2026-12-16T08:00:00+07:00"><time>08:00</time><div>
       <h4><span class="who a">맑으면</span>바나힐 다시 시도<span class="tag-now">지금</span></h4>
       <p>하얏트에서 차로 1시간 정도. 2일차 A안과 같은 순서로 오전에 다녀오기.</p></div></li>
     <li class="ev" data-t="2026-12-16T10:00:00+07:00"><time>오전</time><div>
-      <h4><span class="who b">비 오면</span>리조트 스파 · 수영장<span class="tag-now">지금</span></h4>
-      <p>부모님 쉬는 날. 하얏트 안 스파나 카페에서.</p></div></li>
+      <h4><span class="who b">비 오면</span>오전 리조트에서 쉬기<span class="tag-now">지금</span></h4>
+      <p>부모님 쉬는 날. 조식 천천히, 수영장이나 카페에서.</p></div></li>
+    <li class="ev" data-t="2026-12-16T11:30:00+07:00"><time>11:30</time><div>
+      <h4><span class="who b">비 오면</span><span class="mini" style="--pc:#5B5BD6">밥</span>점심 · 바빌론 스테이크가든 2호점<span class="tag-now">지금</span></h4>
+      <p>베트남 음식이 슬슬 물릴 때쯤 소고기. 하얏트에서 차로 15분.</p>
+      <div class="info"><span>11:00–22:00</span></div>
+      <div class="addr"><span>주소</span>Babylon Steak Garden 2, 18 Phạm Văn Đồng, An Hải</div>
+      <div class="act"><button class="btn" data-show="bbl">주소 보여주기</button><a class="btn" data-q="Babylon Steak Garden 2 18 Phạm Văn Đồng">구글맵</a></div></div></li>
+    <li class="ev key" data-t="2026-12-16T13:30:00+07:00"><time>13:30</time><div>
+      <h4><span class="mini" style="--pc:#5B5BD6">쇼핑</span>롯데마트 · 약국<span class="tag-now">지금</span></h4>
+      <p>건망고·커피·라면 같은 선물을 몰아서 사는 곳. 귀국 전날이라 딱 좋다. 찜해둔 스타 약국이 바로 옆 블록. 바나힐 다녀온 날이면 저녁에 가도 된다(22시까지).</p>
+      <div class="info"><span>22:00까지</span><span>약국 08:30–21:30</span><span>하얏트에서 차로 15분</span></div>
+      <div class="addr"><span>주소</span>Lotte Mart Đà Nẵng, 6 Nại Nam, Hòa Cường</div>
+      <div class="act"><button class="btn" data-show="lotte">주소 보여주기</button><a class="btn" data-q="Lotte Mart Đà Nẵng 6 Nại Nam">구글맵</a></div>
+      <ul class="opts">
+        <li><span class="mini" style="--pc:#5B5BD6">약</span><div><b>스타 약국<span class="wl">찜</span></b> <span class="zh vi">star pharmacy</span><br>롯데마트 옆 블록.<br><span class="vi">Lô 01 khu B2-2, Nại Nam 7, Hòa Cường</span> · <a href="#" data-q="star pharmacy Nại Nam 7 Đà Nẵng">구글맵</a></div></li>
+      </ul></div></li>
     <li class="ev key" data-t="2026-12-16T15:00:00+07:00"><time>15:00</time><div>
       <h4><span class="mini">8</span>미케비치 산책 · 해변 카페<span class="tag-now">지금</span></h4>
       <p>비 그친 틈에. 다낭 대표 해변으로 모래사장이 길다. 우기엔 파도가 세서 붉은 깃발이면 수영 금지.</p>
@@ -559,8 +643,15 @@ footer p+p{margin-top:6px}
       <div class="addr"><span>주소</span>Bãi biển Mỹ Khê, Võ Nguyên Giáp, Đà Nẵng</div>
       <div class="act"><button class="btn" data-show="mk">주소 보여주기</button><a class="btn" data-q="Bãi biển Mỹ Khê">구글맵</a></div></div></li>
     <li class="ev key" data-t="2026-12-16T18:30:00+07:00"><time>18:30</time><div>
-      <h4>마지막 밤 저녁<span class="tag-now">지금</span></h4>
-      <p>미케비치 해산물 식당이나 리조트에서. 다음 날 짐 정리.</p></div></li>
+      <h4><span class="mini" style="--pc:#5B5BD6">밥</span>마지막 저녁 · 안토이 하이산<span class="tag-now">지금</span></h4>
+      <p>미쉐린 안토이의 해산물점. 미케비치 바로 앞이고, 수조에서 해산물 골라 요리법을 정한다. 이 지점만 홈페이지에서 온라인 예약이 된다. 다음 날 짐 정리.</p>
+      <div class="info"><span>22:30까지</span><span>하얏트에서 차로 10분</span></div>
+      <div class="addr"><span>주소</span>Ăn Thôi Hải Sản, 290 Võ Nguyên Giáp, Ngũ Hành Sơn</div>
+      <div class="act"><button class="btn" data-show="aths">주소 보여주기</button><a class="btn" data-q="Ăn Thôi Hải Sản 290 Võ Nguyên Giáp">구글맵</a><a class="btn" href="https://an-thoi.vn/location/" target="_blank" rel="noopener">온라인 예약</a></div>
+      <ul class="opts">
+        <li><span class="mini" style="--pc:#5B5BD6">밥</span><div><b>목꽌 해산물<span class="wl">찜</span></b> <span class="zh vi">Mộc quán Seafood</span><br>2일차에 안 갔으면. 10:30–22:30.<br><span class="vi">26 Tô Hiến Thành, An Hải</span> · <a href="#" data-q="Mộc quán Seafood 26 Tô Hiến Thành Đà Nẵng">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#5B5BD6">밥</span><div><b>벱꾸온<span class="wl">찜</span></b> <span class="zh vi">Bếp Cuốn Đà Nẵng</span><br>2일차에 안 갔으면. 21:00까지.<br><span class="vi">31-33 Trần Bạch Đằng, An Hải</span> · <a href="#" data-q="Bếp Cuốn Đà Nẵng 31 Trần Bạch Đằng">구글맵</a></div></li>
+      </ul></div></li>
   </ol>
 </section>
 
@@ -751,24 +842,34 @@ footer p+p{margin-top:6px}
     cham:{n:'B',ko:'참 조각 박물관 (비 올 때)',vi:'Bảo tàng Điêu khắc Chăm',addr:'2 Bạch Đằng, Hải Châu, Đà Nẵng',ll:[16.06012,108.22308],q:'Museum of Cham Sculpture Da Nang',days:'2일차 B안'},
     bana:{n:'5',ko:'바나힐',vi:'Sun World Ba Na Hills',addr:'Ga cáp treo Bà Nà, Hòa Ninh, Hòa Vang, Đà Nẵng',ll:[15.9967,107.9950],q:'Sun World Ba Na Hills cable car station',days:'2일차 A안 · 안 되면 4일차'},
     hy:{n:'숙2',h:1,ko:'하얏트 리젠시 (숙소2)',vi:'Hyatt Regency Danang Resort and Spa',addr:'5 Trường Sa, Ngũ Hành Sơn, Đà Nẵng',ll:[16.01301,108.26420],q:'Hyatt Regency Danang Resort and Spa',days:'2–4일차 숙박 (12/14–17)'},
-    mm:{n:'6',ko:'마블마운틴 (오행산)',vi:'Ngũ Hành Sơn',addr:'81 Huyền Trân Công Chúa, Ngũ Hành Sơn, Đà Nẵng',ll:[16.0035,108.2625],q:'Marble Mountains Da Nang',days:'3일차 14:00'},
+    mm:{n:'6',ko:'마블마운틴 (오행산)',vi:'Ngũ Hành Sơn',addr:'81 Huyền Trân Công Chúa, Ngũ Hành Sơn, Đà Nẵng',ll:[16.0035,108.2625],q:'Marble Mountains Da Nang',days:'3일차 10:10 (선택)'},
     ha:{n:'7',ko:'호이안 올드타운',vi:'Phố cổ Hội An',addr:'Phố cổ Hội An · Chùa Cầu',ll:[15.87715,108.3260],q:'Japanese Covered Bridge Hoi An',days:'3일차 16:00 · 비 많이 오면 4일차'},
     lanjo:{n:'밥',ko:'란조 (1일차 점심 추천)',vi:'Nhà hàng Làn Gió',addr:'169 Trần Phú, Hải Châu, Đà Nẵng',ll:[16.06661,108.2239],q:'Nhà hàng Làn Gió 169 Trần Phú Đà Nẵng',days:'1일차 13:00 · 10:30–22:30 · 구글맵 예약'},
     anthoi:{n:'밥',ko:'안토이 (1일차 점심 후보)',vi:'Ăn Thôi',addr:'114 Bạch Đằng, Hải Châu, Đà Nẵng',ll:[16.06831,108.22492],q:'Ăn Thôi 114 Bạch Đằng Đà Nẵng',days:'1일차 13:00 후보 · 10:30–21:30 · 예약 불가'},
     herb:{n:'스파',ko:'허벌스파 다낭 1호점',vi:'Herbal Spa - Da Nang Branch 1',addr:'99-101 Phan Tứ, Ngũ Hành Sơn, Đà Nẵng',ll:[16.04647,108.24588],q:'Herbal Spa Da Nang Branch 1 99-101 Phan Tứ',days:'2일차 15:00 · 09:00–22:30'},
-    ath:{n:'밥',ko:'안토이 호이안점',vi:'Ăn Thôi Hội An',addr:'40 Nguyễn Phúc Tần, An Hội, Hội An',ll:[15.87509,108.32482],q:'Ăn Thôi Hội An 40 Nguyễn Phúc Tần',days:'3일차 12:15 · 09:00–22:00'},
     uru:{n:'스파',ko:'우루안 허벌 살롱',vi:'uruan Herbal Salon',addr:'32-34 Bầu Ốc Hạ 2, Hội An Tây',ll:[15.89914,108.31666],q:'uruan Herbal Salon Hội An',days:'3일차 14:00 · 10:00–19:00 · 목 휴무'},
+    tk:{n:'밥',ko:'티엔킴 (1일차 저녁)',vi:'Nhà hàng Thiên Kim',addr:'166 Bạch Đằng, Hải Châu, Đà Nẵng',ll:[16.06663,108.22469],q:'Nhà hàng Thiên Kim 166 Bạch Đằng Đà Nẵng',days:'1일차 18:30 · 10:00–21:30'},
+    cong:{n:'카페',ko:'콩카페 한강점',vi:'Cộng Cà Phê',addr:'98-96 Bạch Đằng, Hải Châu, Đà Nẵng',ll:[16.06905,108.22488],q:'Cộng Cà Phê 98 Bạch Đằng Đà Nẵng',days:'1일차 17:00 · 07:00–23:30'},
+    lst:{n:'쇼핑',ko:'엘스토어',vi:'L STORE',addr:'02 Nguyễn Thái Học, Hải Châu, Đà Nẵng',ll:[16.06793,108.22478],q:'L STORE 02 Nguyễn Thái Học Đà Nẵng',days:'1일차 한시장 근처 · 08:30–21:00'},
+    pho:{n:'밥',ko:'포박하이 (쌀국수)',vi:'Phở Bắc Hải',addr:'30 Trần Quốc Toản, Hải Châu, Đà Nẵng',ll:[16.06625,108.22318],q:'Phở Bắc Hải 30 Trần Quốc Toản Đà Nẵng',days:'2일차 아침 · 06:00–15:00'},
+    bcu:{n:'밥',ko:'벱꾸온',vi:'Bếp Cuốn Đà Nẵng',addr:'31-33 Trần Bạch Đằng, An Hải, Đà Nẵng',ll:[16.05796,108.24515],q:'Bếp Cuốn Đà Nẵng 31 Trần Bạch Đằng',days:'2일차 B안 점심 · 10:30–21:00'},
+    bab:{n:'밥',ko:'바바오이 치킨라이스',vi:'Cơm Gà Bà Buội',addr:'22 Phan Châu Trinh, Hội An',ll:[15.87851,108.33042],q:'Cơm Gà Bà Buội 22 Phan Châu Trinh Hội An',days:'3일차 12:15 · 10–14시, 16:30–20시'},
+    bmp:{n:'간식',ko:'반미프엉',vi:'Bánh Mì Phượng',addr:'2b Phan Châu Trinh, Hội An',ll:[15.8785,108.33205],q:'Bánh Mì Phượng 2b Phan Châu Trinh Hội An',days:'3일차 올드타운 · 06:30–21:00'},
+    son:{n:'밥',ko:'더선 비스트로',vi:'The Son Bistro',addr:'98 Lê Lợi, Hội An',ll:[15.87644,108.32857],q:'The Son Bistro 98 Lê Lợi Hội An',days:'3일차 18:30 · 08:00–23:00'},
+    bbl:{n:'밥',ko:'바빌론 스테이크가든 2호점',vi:'Babylon Steak Garden 2',addr:'18 Phạm Văn Đồng, An Hải, Đà Nẵng',ll:[16.07055,108.24198],q:'Babylon Steak Garden 2 18 Phạm Văn Đồng',days:'4일차 11:30 · 11:00–22:00'},
+    lotte:{n:'쇼핑',ko:'롯데마트 다낭',vi:'Lotte Mart Đà Nẵng',addr:'6 Nại Nam, Hòa Cường, Đà Nẵng',ll:[16.03484,108.22926],q:'Lotte Mart Đà Nẵng 6 Nại Nam',days:'4일차 13:30 · 22:00까지'},
+    aths:{n:'밥',ko:'안토이 하이산 (해산물)',vi:'Ăn Thôi Hải Sản',addr:'290 Võ Nguyên Giáp, Ngũ Hành Sơn, Đà Nẵng',ll:[16.0513,108.24824],q:'Ăn Thôi Hải Sản 290 Võ Nguyên Giáp',days:'4일차 18:30 · 22:30까지 · 온라인 예약'},
     mk:{n:'8',ko:'미케비치',vi:'Bãi biển Mỹ Khê',addr:'Bãi biển Mỹ Khê, Võ Nguyên Giáp, Đà Nẵng',ll:[16.06,108.2468],q:'Bãi biển Mỹ Khê',days:'2일차 B안 · 4일차'}
   };
-  var PC={apt:'#3A3A38',spa:'#F76B15',han:'#F76B15',br:'#F76B15',drg:'#F76B15',cham:'#0E9F8E',bana:'#0E9F8E',hy:'#0E9F8E',mm:'#E5484D',ha:'#E5484D',mk:'#5B5BD6',lanjo:'#F76B15',anthoi:'#F76B15',herb:'#0E9F8E',ath:'#E5484D',uru:'#E5484D'};
+  var PC={apt:'#3A3A38',spa:'#F76B15',han:'#F76B15',br:'#F76B15',drg:'#F76B15',cham:'#0E9F8E',bana:'#0E9F8E',hy:'#0E9F8E',mm:'#E5484D',ha:'#E5484D',mk:'#5B5BD6',lanjo:'#F76B15',anthoi:'#F76B15',herb:'#0E9F8E',uru:'#E5484D',tk:'#F76B15',cong:'#F76B15',lst:'#F76B15',pho:'#0E9F8E',bcu:'#0E9F8E',bab:'#E5484D',bmp:'#E5484D',son:'#E5484D',bbl:'#5B5BD6',lotte:'#5B5BD6',aths:'#5B5BD6'};
   var DAYC={d1:'#F76B15',d2:'#0E9F8E',d3:'#E5484D',d4:'#5B5BD6',d5:'#D6409F'};
-  var TR={d1:[{k:['apt','spa','lanjo','han','br','drg','br']}],
-    d2:[{who:'A 맑으면',c:'a',k:['br','bana','herb','hy']},{who:'B 비 오면',c:'b',k:['br','cham','mk','herb','hy']}],
-    d3:[{who:'차량 10시간',c:'all',k:['hy','mm','ath','uru','ha','hy']}],
-    d4:[{who:'맑으면',c:'a',k:['hy','bana','hy']},{who:'비 오면',c:'b',k:['hy','mk','hy']}],
+  var TR={d1:[{k:['apt','spa','lanjo','han','br','cong','tk','drg','br']}],
+    d2:[{who:'A 맑으면',c:'a',k:['br','bana','herb','hy']},{who:'B 비 오면',c:'b',k:['br','pho','cham','bcu','mk','herb','hy']}],
+    d3:[{who:'차량 10시간',c:'all',k:['hy','mm','bab','uru','ha','son','hy']}],
+    d4:[{who:'맑으면',c:'a',k:['hy','bana','hy']},{who:'비 오면',c:'b',k:['hy','bbl','lotte','hy','aths','hy']}],
     d5:[{k:['hy','apt']}]};
-  var SHORT={apt:'공항',spa:'더힐스파',han:'한시장',br:'숙소1',drg:'용다리',cham:'참 박물관',bana:'바나힐',hy:'숙소2',mm:'마블마운틴',ha:'호이안',mk:'미케비치',lanjo:'란조',anthoi:'안토이',herb:'허벌스파',ath:'안토이 호이안',uru:'우루안'};
-  var FIT={d1:['spa','han','br','drg','lanjo','anthoi'],d2:['br','bana','herb','hy'],d3:['hy','mm','uru','ha'],d4:['hy','bana','mk'],d5:['hy','apt']};
+  var SHORT={apt:'공항',spa:'더힐스파',han:'한시장',br:'숙소1',drg:'용다리',cham:'참 박물관',bana:'바나힐',hy:'숙소2',mm:'마블마운틴',ha:'호이안',mk:'미케비치',lanjo:'란조',anthoi:'안토이',herb:'허벌스파',uru:'우루안',tk:'티엔킴',cong:'콩카페',lst:'엘스토어',pho:'포박하이',bcu:'벱꾸온',bab:'바바오이',bmp:'반미프엉',son:'더선 비스트로',bbl:'바빌론',lotte:'롯데마트',aths:'안토이 하이산'};
+  var FIT={d1:['spa','han','br','drg','lanjo','anthoi','cong','tk','lst'],d2:['br','bana','herb','hy','pho','bcu'],d3:['hy','mm','uru','ha','bab','bmp','son'],d4:['hy','bana','mk','bbl','lotte','aths'],d5:['hy','apt']};
   var NOTE={};
   var STAY={
     d1:{k:'br',lab:'오늘 밤 숙소',t:'브릴리언트 호텔 (숙소1)',nt:'체크인 14:00 · 한강변, 한시장 걸어서 3분 · 객실 2개'},
@@ -782,7 +883,7 @@ footer p+p{margin-top:6px}
     '2026-12-14T08:30:00+07:00':['프랑스 식민지 시절 피서지로 개발된 산 위 테마파크. 정상은 해발 1,487m라 시내보다 훨씬 서늘하다.','세계에서 손꼽히게 긴 케이블카를 타고 올라간다. 골든브릿지는 거대한 두 손이 다리를 받친 모양.','걷는 양이 많으니 부모님은 중간중간 쉬면서. 안개 끼면 아무것도 안 보이니 날씨가 제일 중요.'],
     '2026-12-13T13:00:00+07:00':['안토이는 2024년부터 3년 연속 미쉐린 빕구르망에 오른 베트남 가정식 식당. 미케비치 앞에는 해산물 전문점 안토이 하이산도 있다.','란조는 베트남 요리를 깔끔하게 낸 레스토랑. 창가에서 핑크 성당이 보인다.'],
     '2026-12-14T09:00:00+07:00':['베트남 중부를 다스렸던 참파 왕국의 사암 조각을 모은 박물관. 참 조각 컬렉션으로는 세계에서 손꼽히게 크다.','실내라 비 오는 날 좋고, 동선이 짧아 부모님도 부담 없다.'],
-    '2026-12-15T14:00:00+07:00':['대리석·석회암 봉우리 다섯 개를 음양오행(물·나무·불·쇠·흙)에서 따와 이름 붙였다.','현공 동굴(Huyền Không)은 천장 구멍으로 빛이 들어오는 큰 동굴 법당. 비 오는 날에도 볼 만하다.'],
+    '2026-12-15T10:10:00+07:00':['대리석·석회암 봉우리 다섯 개를 음양오행(물·나무·불·쇠·흙)에서 따와 이름 붙였다.','현공 동굴(Huyền Không)은 천장 구멍으로 빛이 들어오는 큰 동굴 법당. 비 오는 날에도 볼 만하다.'],
     '2026-12-15T16:00:00+07:00':['15–19세기 국제 무역항으로 번성했던 옛 도시. 1999년 유네스코 세계유산.','상징은 일본인이 지었다는 지붕 덮인 다리 내원교(Chùa Cầu). 2만동 지폐 뒷면 그림.','노란 벽 건물과 색색의 등불이 켜지는 해 질 녘이 제일 예쁘다.'],
     '2026-12-16T15:00:00+07:00':['길이 수 km의 모래사장이 이어지는 다낭 대표 해변.','12월엔 파도가 높은 날이 많아 해변 산책·카페 위주로.']
   };
@@ -807,7 +908,7 @@ footer p+p{margin-top:6px}
 
   // places
   var ul=document.getElementById('places');
-  ['apt','spa','lanjo','anthoi','han','br','drg','bana','cham','herb','hy','mm','ath','uru','ha','mk'].forEach(function(k){var p=P[k];var li=document.createElement('li');
+  ['apt','spa','lanjo','anthoi','han','lst','br','cong','tk','drg','pho','bana','cham','bcu','herb','hy','mm','bab','uru','ha','bmp','son','bbl','lotte','mk','aths'].forEach(function(k){var p=P[k];var li=document.createElement('li');
     li.innerHTML='<span>'+mini(k)+'</span><div><h4>'+p.ko+'</h4><div class="zh vi">'+p.vi+'</div><div class="ad"><span>주소</span>'+p.addr+'</div><div class="days">'+p.days+'</div>'+
     '<div class="btns" style="margin-top:10px"><button class="btn" data-show="'+k+'" style="padding:6px 10px;font-size:12px;border-radius:8px">주소 보여주기</button><a class="btn" target="_blank" rel="noopener" href="'+gmaps(p.q)+'" style="padding:6px 10px;font-size:12px;border-radius:8px">구글맵</a></div></div>';ul.appendChild(li);});
 
@@ -826,7 +927,7 @@ footer p+p{margin-top:6px}
     mapRoute.innerHTML=d==='all'?'<span>바나힐과 호이안은 지도 밖. 날짜를 누르면 그날 루트만 보인다.</span>':trHTML(d,false)+'<span style="width:100%;font-size:12.5px">숙소: <b>'+STAY[d].t+'</b></span>';
     if(!map)return;
     Object.keys(lines).forEach(function(x){var on=(d==='all'||d===x);lines[x].forEach(function(l){l.setStyle({opacity:on?(d==='all'?.6:1):0});});});
-    Object.keys(markers).forEach(function(k){var on=d==='all'||R[d].indexOf(k)>-1||(d==='d1'&&k==='anthoi');var el=markers[k].getElement();if(el)el.firstChild.classList.toggle('dim',!on);});
+    Object.keys(markers).forEach(function(k){var on=d==='all'||R[d].indexOf(k)>-1||(FIT[d]&&FIT[d].indexOf(k)>-1);var el=markers[k].getElement();if(el)el.firstChild.classList.toggle('dim',!on);});
     if(d==='all')map.fitBounds(cityBounds(),{padding:[28,28]});else map.fitBounds(L.latLngBounds((FIT[d]||R[d]).map(function(k){return P[k].ll;})),{padding:[40,40]});}
   if(window.L){var el=document.getElementById('map');el.innerHTML='';
     map=L.map(el,{scrollWheelZoom:false});
